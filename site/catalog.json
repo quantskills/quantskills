@@ -1,5 +1,5 @@
 {
-  "snapshot_id": "sha256:737e3885fb6ea8a2efa47b5e74ceabfae9719c55499d4b1a0e662a4fab7494d1",
+  "snapshot_id": "sha256:486e04d55a9c597a6ffdebcc1667934296510b95667ae466f6375e53d8e534ec",
   "taxonomy": {
     "categories": {
       "10": {
@@ -413,6 +413,58 @@
     ]
   },
   "assets": [
+    {
+      "catalog": {
+        "category": "09",
+        "subcategory": "09.monitor-risk-agent"
+      },
+      "catalog_status": "approved",
+      "category": "09",
+      "commit_sha": "a969cc35ddff0456a391cbd88163a119473ff143",
+      "current_ranking_eligible": false,
+      "declaration_file": "AGENTS.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Monitor live-exported Alpha factor outputs for timeliness, completeness, schema integrity, distribution drift, coverage, and recovery with auditable state logs. Use when checking deployed Alpha factor health or auditing factor output stability.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "agent-alpha-health-monitor",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "agent",
+      "requires": [],
+      "stage": "monitoring",
+      "status": "active",
+      "subcategory": "09.monitor-risk-agent",
+      "summary_en": "Monitors Alpha factor outputs for timeliness, schema integrity, distribution drift, and recovery with auditable state logs.",
+      "summary_zh": "持续检查 Alpha 因子输出时效、完整性、分布漂移与恢复状态，并留存基线与审计记录。",
+      "tags": [
+        "alpha-monitoring",
+        "data-quality",
+        "drift-detection",
+        "audit-log"
+      ],
+      "url": "https://github.com/quantskills/agent-alpha-health-monitor",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "monitoring",
+        "workflow_stages": [
+          "monitoring",
+          "data-quality",
+          "reporting"
+        ]
+      },
+      "evaluation": null
+    },
     {
       "catalog": {
         "category": "09",
@@ -1087,6 +1139,59 @@
       },
       "catalog_status": "approved",
       "category": "09",
+      "commit_sha": "bbecd6a0e817fa51964fe18345dfd38bf4b139de",
+      "current_ranking_eligible": false,
+      "declaration_file": "AGENTS.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Orchestrate an A2A multi-agent equity research roundtable combining Buffett, Lynch, and Fisher analytical perspectives on A-share fundamentals via PandaData. Use when comparing multi-framework fundamental views and synthesizing structured research debates.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "agent-investor-roundtable",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "agent",
+      "requires": [],
+      "stage": "orchestration",
+      "status": "active",
+      "subcategory": "09.research-agent",
+      "summary_en": "Orchestrates an A2A multi-agent research roundtable combining Buffett, Lynch, and Fisher fundamental lenses for A-share analysis.",
+      "summary_zh": "基于 A2A 架构协调多风格投研智能体对 A 股基本面进行并行剖析、分歧汇总与研究报告输出。",
+      "tags": [
+        "a2a",
+        "multi-agent",
+        "fundamental-analysis",
+        "a-share",
+        "roundtable"
+      ],
+      "url": "https://github.com/quantskills/agent-investor-roundtable",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "orchestration",
+        "workflow_stages": [
+          "orchestration",
+          "evaluation",
+          "reporting"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "09",
+        "subcategory": "09.research-agent"
+      },
+      "catalog_status": "approved",
+      "category": "09",
       "commit_sha": "59d2896e7e87faf466f7f367cebad9962e9766c9",
       "declaration_file": "AGENTS.md",
       "declaration_status": "legacy",
@@ -1592,6 +1697,60 @@
       },
       "catalog_status": "approved",
       "category": "03",
+      "commit_sha": "92a8f3970b78908b78b1a2dc8a03b478825baf09",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Build, validate, and query A-share cash ex-dividend event studies covering pre-ex-dividend holding and post-ex-dividend recovery modes with tax and no-lookahead checks. Use when researching A-share dividend capture or ex-dividend price behavior.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-a-share-dividend-arb",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "backtesting",
+      "status": "active",
+      "subcategory": "03.a-share-equity",
+      "summary_en": "Builds and validates A-share cash ex-dividend event studies across pre-ex and post-ex recovery modes with tax and lookahead checks.",
+      "summary_zh": "基于 PandaData 构建与检验 A 股现金分红除息前后事件研究，覆盖填权/抢权模式与税费边界校验。",
+      "tags": [
+        "a-share",
+        "dividend",
+        "ex-dividend",
+        "event-study",
+        "arbitrage"
+      ],
+      "url": "https://github.com/quantskills/skill-a-share-dividend-arb",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "backtesting",
+        "workflow_stages": [
+          "data-ingestion",
+          "factor-generation",
+          "backtesting",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "03",
+        "subcategory": "03.a-share-equity"
+      },
+      "catalog_status": "approved",
+      "category": "03",
       "commit_sha": "e0984965ff8bd26fec67a798a9f35c5717d0a301",
       "declaration_file": "SKILL.md",
       "declaration_status": "legacy",
@@ -1749,6 +1908,60 @@
         "recommendation_rank": null,
         "recommendation_group": null
       }
+    },
+    {
+      "catalog": {
+        "category": "03",
+        "subcategory": "03.a-share-equity"
+      },
+      "catalog_status": "approved",
+      "category": "03",
+      "commit_sha": "9d0ba015eff5cbaf6dbb31c1df321be486163e9b",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Develop, compute, and validate an A-share private placement discount and share-unlock event-driven Alpha factor with lookahead and backtest diagnostics. Use when researching private placement discount rates and post-unlock excess return behavior.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-a-share-placement-discount-alpha",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "factor-generation",
+      "status": "active",
+      "subcategory": "03.a-share-equity",
+      "summary_en": "Develops and validates an A-share private placement discount and lockup-unlock event-driven Alpha factor with backtest checks.",
+      "summary_zh": "构建并检验 A 股定向增发折价率与解禁事件驱动 Alpha 因子，包含验证脚本与回测分析。",
+      "tags": [
+        "a-share",
+        "private-placement",
+        "lockup-unlock",
+        "event-driven",
+        "alpha"
+      ],
+      "url": "https://github.com/quantskills/skill-a-share-placement-discount-alpha",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "factor-generation",
+        "workflow_stages": [
+          "data-ingestion",
+          "factor-generation",
+          "backtesting",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
     },
     {
       "catalog": {
@@ -3942,6 +4155,60 @@
     },
     {
       "catalog": {
+        "category": "03",
+        "subcategory": "03.macro-cross-asset"
+      },
+      "catalog_status": "approved",
+      "category": "03",
+      "commit_sha": "bf5147dc67ce50813cf6b7ccc7c40c59f06efa04",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Test foreign-to-domestic commodity spillover signals with strict availability-timestamp alignment, FX conversion, lag baselines, misalignment placebos, and OOS evaluation. Use when verifying whether overseas market moves yield executable domestic signals.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-cross-market-executable-signal",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "evaluation",
+      "status": "active",
+      "subcategory": "03.macro-cross-asset",
+      "summary_en": "Tests foreign-to-domestic commodity spillover signals with strict availability-timestamp alignment, FX conversion, and OOS placebos.",
+      "summary_zh": "在严格发布时间对齐与汇率换算下，检验外盘到国内商品传导能否形成可执行样本外信号。",
+      "tags": [
+        "cross-market",
+        "timestamp-alignment",
+        "commodities",
+        "fx",
+        "oos-validation"
+      ],
+      "url": "https://github.com/quantskills/skill-cross-market-executable-signal",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "evaluation",
+        "workflow_stages": [
+          "data-quality",
+          "feature-engineering",
+          "backtesting",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
         "category": "04",
         "subcategory": "04.regulatory-compliance"
       },
@@ -3995,6 +4262,58 @@
         "recommendation_rank": null,
         "recommendation_group": null
       }
+    },
+    {
+      "catalog": {
+        "category": "07",
+        "subcategory": "07.walk-forward-oos"
+      },
+      "catalog_status": "approved",
+      "category": "07",
+      "commit_sha": "39a7b6318e5493f39171b4bfc7cbbdef5076ee04",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Evaluate CTA parameter sharing, training-only commodity grouping, unseen-symbol transfer, and future-period generalization from exported parameter-grid return panels. Use when testing whether CTA parameter selection generalizes across markets and time.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-cta-parameter-generalization",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "evaluation",
+      "status": "active",
+      "subcategory": "07.walk-forward-oos",
+      "summary_en": "Evaluates CTA parameter sharing, commodity grouping, and unseen-symbol/future-period generalization from exported backtest return panels.",
+      "summary_zh": "基于参数网格收益面板，对比固定参数、全局共享、品种分组与单品种选参在未见品种与未来样本外的泛化能力。",
+      "tags": [
+        "cta",
+        "parameter-sharing",
+        "generalization",
+        "walk-forward",
+        "futures"
+      ],
+      "url": "https://github.com/quantskills/skill-cta-parameter-generalization",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "evaluation",
+        "workflow_stages": [
+          "backtesting",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
     },
     {
       "catalog": {
@@ -4659,6 +4978,60 @@
     },
     {
       "catalog": {
+        "category": "03",
+        "subcategory": "03.a-share-equity"
+      },
+      "catalog_status": "approved",
+      "category": "03",
+      "commit_sha": "7019dfda7aacd480c68d13bc15d346241234c029",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Run a six-module A-share market-leader (龙头战法) quantitative review covering leader scoring, concept heat, LHB seat structure, position sizing, market regime, and post-trade review. Use when reviewing A-share limit-up leaders and market sentiment regimes.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-dragon-head-hunter",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "reporting",
+      "status": "active",
+      "subcategory": "03.a-share-equity",
+      "summary_en": "Six-module A-share market-leader review skill covering leader scoring, concept heat, LHB seat analysis, and market regime diagnostics.",
+      "summary_zh": "基于量化规则的 A 股龙头战法六大模块复盘工具，涵盖龙头评分、概念热度、龙虎榜席位与市场环境评估。",
+      "tags": [
+        "a-share",
+        "limit-up",
+        "sector-leader",
+        "lhb",
+        "trade-review"
+      ],
+      "url": "https://github.com/quantskills/skill-dragon-head-hunter",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "reporting",
+        "workflow_stages": [
+          "feature-engineering",
+          "evaluation",
+          "risk",
+          "reporting"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
         "category": "08",
         "subcategory": "08.news-disclosures"
       },
@@ -4766,6 +5139,58 @@
         "recommendation_rank": null,
         "recommendation_group": null
       }
+    },
+    {
+      "catalog": {
+        "category": "01",
+        "subcategory": "01.normalization-master-data"
+      },
+      "catalog_status": "approved",
+      "category": "01",
+      "commit_sha": "c6fbcc1e1e7fe23f566f9f02b1293267977c44b1",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Fetch, normalize, and classify A-share listed company ownership nature (SOE, central SOE, private, foreign, etc.) from PandaData into standardized Parquet tables. Use when mapping A-share equity ownership categories for factor or agent workflows.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-equity-nature-mapper",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "data-ingestion",
+      "status": "active",
+      "subcategory": "01.normalization-master-data",
+      "summary_en": "Fetches and normalizes A-share listed company ownership categories (SOE, private, foreign) from PandaData into Parquet tables.",
+      "summary_zh": "从 PandaData 拉取并标准化 A 股上市公司股权性质（国资/民营/外资等），输出规范化分类地图与 Parquet 文件。",
+      "tags": [
+        "a-share",
+        "ownership-type",
+        "master-data",
+        "corporate-action",
+        "parquet"
+      ],
+      "url": "https://github.com/quantskills/skill-equity-nature-mapper",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "data-ingestion",
+        "workflow_stages": [
+          "data-ingestion",
+          "data-quality"
+        ]
+      },
+      "evaluation": null
     },
     {
       "catalog": {
@@ -4986,6 +5411,60 @@
         "recommendation_rank": 10,
         "recommendation_group": "skill:03"
       }
+    },
+    {
+      "catalog": {
+        "category": "03",
+        "subcategory": "03.etf-fund-index"
+      },
+      "catalog_status": "approved",
+      "category": "03",
+      "commit_sha": "57fd1b4499f25a58029fd890b76e9221401225a8",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Scan A-share ETF premium/discount spreads, self-computed IOPV, cash-substitution/suspension risks, impact costs, and historical z-scores, or query pre-exported Parquet outputs. Use when evaluating ETF premium/discount arbitrageability.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-etf-premium-scan",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "factor-screening",
+      "status": "active",
+      "subcategory": "03.etf-fund-index",
+      "summary_en": "Scans A-share ETF premiums/discounts, self-computed IOPV, suspension/cash-substitution risks, and historical z-scores with Parquet outputs.",
+      "summary_zh": "计算并扫描 A 股 ETF 折溢价、自算 IOPV、现金替代/停牌与冲击成本，并提供预生成结果查询。",
+      "tags": [
+        "etf",
+        "iopv",
+        "premium-discount",
+        "arbitrage",
+        "a-share"
+      ],
+      "url": "https://github.com/quantskills/skill-etf-premium-scan",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "factor-screening",
+        "workflow_stages": [
+          "data-ingestion",
+          "factor-screening",
+          "backtesting",
+          "monitoring"
+        ]
+      },
+      "evaluation": null
     },
     {
       "catalog": {
@@ -5621,6 +6100,59 @@
         "recommendation_rank": null,
         "recommendation_group": null
       }
+    },
+    {
+      "catalog": {
+        "category": "02",
+        "subcategory": "02.factor-evaluation"
+      },
+      "catalog_status": "approved",
+      "category": "02",
+      "commit_sha": "7769d8e0c1edd996574659adafa72e2ddc711f9f",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Monitor calendar-time factor effectiveness with rolling IC/IR, negative CUSUM change-point detection, Kalman posterior IC, decay probabilities, and weight-reduction suggestions. Use when checking whether an alpha factor is decaying or requires down-weighting.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-factor-health-monitor",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "monitoring",
+      "status": "active",
+      "subcategory": "02.factor-evaluation",
+      "summary_en": "Monitors calendar-time factor decay using rolling IC/IR, negative CUSUM, and Kalman filtering to output health alerts and weight adjustments.",
+      "summary_zh": "基于滚动 IC/IR、负向 CUSUM 与卡尔曼滤波持续监测因子衰退概率，输出绿黄红预警与降权建议。",
+      "tags": [
+        "factor-decay",
+        "cusum",
+        "kalman-filter",
+        "ic-monitoring",
+        "rebalancing"
+      ],
+      "url": "https://github.com/quantskills/skill-factor-health-monitor",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "monitoring",
+        "workflow_stages": [
+          "evaluation",
+          "monitoring",
+          "risk"
+        ]
+      },
+      "evaluation": null
     },
     {
       "catalog": {
@@ -6325,6 +6857,59 @@
     {
       "catalog": {
         "category": "02",
+        "subcategory": "02.factor-orthogonalization-blending"
+      },
+      "catalog_status": "approved",
+      "category": "02",
+      "commit_sha": "0817161e623c78f73851c350d21d01265a7e7d81",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Train, validate, and benchmark dynamic long-only multi-factor blend weights using a reproducible PPO actor-critic against equal, ICIR, and score-based static baselines. Use when testing RL-based factor weighting with strict OOS and cost stress checks.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-factor-rl-weighting",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "modeling",
+      "status": "active",
+      "subcategory": "02.factor-orthogonalization-blending",
+      "summary_en": "Trains and validates dynamic long-only multi-factor blend weights with PPO actor-critic against static equal and ICIR baselines.",
+      "summary_zh": "用可复现 PPO 强化学习动态优化多因子非负合成权重，并与等权、ICIR 及质量加权基线做样本外与成本对照。",
+      "tags": [
+        "multi-factor",
+        "reinforcement-learning",
+        "ppo",
+        "factor-blending",
+        "weighting"
+      ],
+      "url": "https://github.com/quantskills/skill-factor-rl-weighting",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "modeling",
+        "workflow_stages": [
+          "modeling",
+          "portfolio-construction",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "02",
         "subcategory": "02.factor-idea-generation"
       },
       "catalog_status": "approved",
@@ -6483,6 +7068,58 @@
         "recommendation_rank": null,
         "recommendation_group": null
       }
+    },
+    {
+      "catalog": {
+        "category": "03",
+        "subcategory": "03.etf-fund-index"
+      },
+      "catalog_status": "approved",
+      "category": "03",
+      "commit_sha": "08100fc1522f8551af310aca4153efe403d121b3",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Generate a four-dimensional China mutual fund market overview report with category structure, fee distribution, operational status, interactive ECharts visuals, and fund search via PandaData. Use when surveying Chinese fund categories or fee structures.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-fund-category-overview",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "reporting",
+      "status": "active",
+      "subcategory": "03.etf-fund-index",
+      "summary_en": "Generates a four-dimensional China fund market overview report covering categories, fee distributions, status, and ECharts visuals via PandaData.",
+      "summary_zh": "基于 PandaData 基金列表生成中国全市场基金四维分类总览报告、费率/状态分布与 ECharts 交互图表。",
+      "tags": [
+        "mutual-funds",
+        "fund-classification",
+        "echarts",
+        "china-funds",
+        "reporting"
+      ],
+      "url": "https://github.com/quantskills/skill-fund-category-overview",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "reporting",
+        "workflow_stages": [
+          "data-ingestion",
+          "reporting"
+        ]
+      },
+      "evaluation": null
     },
     {
       "catalog": {
@@ -7032,6 +7669,59 @@
         "recommendation_rank": null,
         "recommendation_group": null
       }
+    },
+    {
+      "catalog": {
+        "category": "04",
+        "subcategory": "04.market-regime"
+      },
+      "catalog_status": "approved",
+      "category": "04",
+      "commit_sha": "8501e8773f8f9d1eb68fdf9bd57657b9985d4bc4",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Compute and query low-frequency CTA futures trend-environment snapshots measuring trend signal-to-noise ratio, range amplitude, directional breadth, and regime evolution from local PandaData caches. Use when diagnosing whether futures markets favor trend-following CTA.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-futures-trend-environment",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "monitoring",
+      "status": "active",
+      "subcategory": "04.market-regime",
+      "summary_en": "Computes low-frequency CTA futures trend-environment metrics including trend SNR, range amplitude, and directional breadth from local caches.",
+      "summary_zh": "基于本地期货行情缓存与动态流动性池计算 CTA 趋势信噪比、区间振幅与方向广度，刻画期货趋势环境状态。",
+      "tags": [
+        "futures",
+        "cta",
+        "trend-regime",
+        "market-environment",
+        "signal-to-noise"
+      ],
+      "url": "https://github.com/quantskills/skill-futures-trend-environment",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "monitoring",
+        "workflow_stages": [
+          "feature-engineering",
+          "monitoring",
+          "reporting"
+        ]
+      },
+      "evaluation": null
     },
     {
       "catalog": {
@@ -9037,6 +9727,60 @@
     },
     {
       "catalog": {
+        "category": "04",
+        "subcategory": "04.corporate-event"
+      },
+      "catalog_status": "approved",
+      "category": "04",
+      "commit_sha": "9c6b1903da157d6c25c5cc3f3033d35bd13e9d6e",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Track and evaluate litigation, arbitration, criminal proceedings, and regulatory enforcement events for global listed companies with source-traceable case schemas and materiality scoring. Use when auditing corporate legal or regulatory event risks.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-litigation-arbitration-tracker",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "monitoring",
+      "status": "active",
+      "subcategory": "04.corporate-event",
+      "summary_en": "Tracks global listed-company litigation, arbitration, and regulatory enforcement with source-traceable case schemas and materiality scoring.",
+      "summary_zh": "追踪全球上市公司诉讼、仲裁与监管执法事件，输出可溯源案件结构化数据、重大性评估与风险报告。",
+      "tags": [
+        "litigation",
+        "arbitration",
+        "regulatory-risk",
+        "corporate-events",
+        "due-diligence"
+      ],
+      "url": "https://github.com/quantskills/skill-litigation-arbitration-tracker",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "monitoring",
+        "workflow_stages": [
+          "data-ingestion",
+          "monitoring",
+          "risk",
+          "reporting"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
         "category": "02",
         "subcategory": "02.factor-generation"
       },
@@ -9149,6 +9893,168 @@
     },
     {
       "catalog": {
+        "category": "02",
+        "subcategory": "02.factor-generation"
+      },
+      "catalog_status": "approved",
+      "category": "02",
+      "commit_sha": "291b18ee269faa562990f0b559c29f583cfc3d5e",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Compute, validate, and backtest A-share limit-up break-and-reopen (炸板回封) intraday microstructure alpha factors (A0501/A0502) with lookahead checks and Parquet outputs. Use when studying A-share limit-up reopen absorption and turnover signals.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-lsy-a5-limitup-reopen-alpha",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "factor-generation",
+      "status": "active",
+      "subcategory": "02.factor-generation",
+      "summary_en": "Computes and validates A-share limit-up break-and-reopen intraday alpha factors (A0501/A0502) with lookahead checks and backtests.",
+      "summary_zh": "构建并验证 A 股涨停炸板回封微观结构 Alpha 因子（A0501/A0502），覆盖分钟线识别、未来函数校验与回测。",
+      "tags": [
+        "a-share",
+        "limit-up",
+        "intraday",
+        "alpha-factor",
+        "microstructure"
+      ],
+      "url": "https://github.com/quantskills/skill-lsy-a5-limitup-reopen-alpha",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "factor-generation",
+        "workflow_stages": [
+          "data-ingestion",
+          "factor-generation",
+          "backtesting",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "02",
+        "subcategory": "02.factor-generation"
+      },
+      "catalog_status": "approved",
+      "category": "02",
+      "commit_sha": "a16705082174641b7ef1474dcddd92efb46bfec8",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Develop, compute, validate, and backtest an A-share sector/concept heat overheating-reversal alpha factor based on Shenwan Level-1 industry activity. Use when researching industry crowding and short-term overheating reversal factors in A-shares.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-lsy-a7-concept-heat-factor",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "factor-generation",
+      "status": "active",
+      "subcategory": "02.factor-generation",
+      "summary_en": "Develops and validates an A-share sector and concept overheating-reversal alpha factor using Shenwan industry activity.",
+      "summary_zh": "基于申万一级行业活跃度构建并验证 A 股概念/行业过热反转 Alpha 因子，包含未来函数检测与回测评估。",
+      "tags": [
+        "a-share",
+        "concept-heat",
+        "sector-reversal",
+        "alpha-factor",
+        "shenwan"
+      ],
+      "url": "https://github.com/quantskills/skill-lsy-a7-concept-heat-factor",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "factor-generation",
+        "workflow_stages": [
+          "data-ingestion",
+          "factor-generation",
+          "backtesting",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "02",
+        "subcategory": "02.factor-generation"
+      },
+      "catalog_status": "approved",
+      "category": "02",
+      "commit_sha": "319698ec3429db5d0065dfc1cd6b03f2e7e67a5f",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Develop, compute, validate, and backtest an A-share overnight call-auction short-term reversal alpha factor (H=5) with close-decision alignment and lookahead checks. Use when researching A-share overnight gap and call-auction mean-reversion factors.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-lsy-a8-overnight-call-auction",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "factor-generation",
+      "status": "active",
+      "subcategory": "02.factor-generation",
+      "summary_en": "Develops and validates an A-share overnight call-auction short-term reversal alpha factor (H=5) with lookahead checks.",
+      "summary_zh": "构建并验证 A 股隔夜集合竞价短期反转（H=5）Alpha 因子，包含收盘决策对齐、未来函数检测与回测评估。",
+      "tags": [
+        "a-share",
+        "call-auction",
+        "overnight-gap",
+        "short-term-reversal",
+        "alpha-factor"
+      ],
+      "url": "https://github.com/quantskills/skill-lsy-a8-overnight-call-auction",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "factor-generation",
+        "workflow_stages": [
+          "data-ingestion",
+          "factor-generation",
+          "backtesting",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
         "category": "07",
         "subcategory": "07.workflow-audit"
       },
@@ -9204,6 +10110,59 @@
     {
       "catalog": {
         "category": "07",
+        "subcategory": "07.signal-stability"
+      },
+      "catalog_status": "approved",
+      "category": "07",
+      "commit_sha": "43c9e7ffc4864261deb0f5104221b3184fab0840",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Detect homogeneity among AI-generated candidate strategies using four-channel code/signal/position/return similarity clustering and evaluate whether diversity constraints improve OOS portfolio risk. Use when deduplicating or selecting strategy pools.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-lsy-e12-strategy-diversity",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "evaluation",
+      "status": "active",
+      "subcategory": "07.signal-stability",
+      "summary_en": "Detects AI-strategy homogeneity via four-channel similarity clustering and tests whether diversity constraints improve OOS portfolios.",
+      "summary_zh": "用代码-信号-持仓-收益四路联合相似度聚类检测 AI 策略同质化，并对照检验多样性约束对样本外组合的影响。",
+      "tags": [
+        "strategy-diversity",
+        "similarity-clustering",
+        "ai-strategies",
+        "portfolio-selection",
+        "oos-validation"
+      ],
+      "url": "https://github.com/quantskills/skill-lsy-e12-strategy-diversity",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "evaluation",
+        "workflow_stages": [
+          "factor-screening",
+          "portfolio-construction",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "07",
         "subcategory": "07.workflow-audit"
       },
       "catalog_status": "approved",
@@ -9243,6 +10202,807 @@
         "workflow_stages": [
           "evaluation",
           "reporting"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "07",
+        "subcategory": "07.workflow-audit"
+      },
+      "catalog_status": "approved",
+      "category": "07",
+      "commit_sha": "2f231dec2f43f1dacbfd44016756fcd84d03af2f",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Measure marginal accuracy gains versus token compute costs across inference budget tiers (B0-B4) under a frozen AI research workflow and validate stopping rules on holdout sets. Use when auditing whether extra AI research compute is cost-effective.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-lsy-e17-ai-research-compute-scaling",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "evaluation",
+      "status": "active",
+      "subcategory": "07.workflow-audit",
+      "summary_en": "Evaluates marginal quality gains vs. token costs across compute budget tiers (B0-B4) and validates stopping rules on holdout tasks.",
+      "summary_zh": "在固定 AI 研究工作流下分档扫描 B0-B4 计算预算的边际收益与真实 token 成本，并在留出集验证停止阈值。",
+      "tags": [
+        "compute-scaling",
+        "llm-evaluation",
+        "stopping-rule",
+        "evo",
+        "cost-benefit"
+      ],
+      "url": "https://github.com/quantskills/skill-lsy-e17-ai-research-compute-scaling",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "evaluation",
+        "workflow_stages": [
+          "evaluation",
+          "reporting"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "05",
+        "subcategory": "05.performance-attribution"
+      },
+      "catalog_status": "approved",
+      "category": "05",
+      "commit_sha": "62d2cfe97e07c30f9846995271d271c5d2b669ed",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Trace and reconcile AI trading workflow PnL across frozen source parameters, order intents, actual replay fills, positions, and cash ledgers using decision logs and standard-library evidence verification. Use when attributing trading workflow PnL discrepancies.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-lsy-e20-evo-pnl-attribution",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "evaluation",
+      "status": "active",
+      "subcategory": "05.performance-attribution",
+      "summary_en": "Traces AI trading workflow PnL across source parameters, order intents, replay fills, and cash ledgers with offline evidence verification.",
+      "summary_zh": "从决策日志、源码参数、订单意图到实际成交与资金账目建立可复核证据链，定位 AI 交易流程的盈亏来源。",
+      "tags": [
+        "pnl-attribution",
+        "decision-logs",
+        "backtrader",
+        "evo",
+        "audit-trail"
+      ],
+      "url": "https://github.com/quantskills/skill-lsy-e20-evo-pnl-attribution",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "evaluation",
+        "workflow_stages": [
+          "backtesting",
+          "evaluation",
+          "reporting"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "05",
+        "subcategory": "05.position-orders"
+      },
+      "catalog_status": "approved",
+      "category": "05",
+      "commit_sha": "06057a3b82567c328989b96eaea80df7dd529ac9",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Compare fixed sizing, historical volatility (HV), pure implied volatility (IV), and HV+IV position sizing on a frozen PTA futures trend strategy across 2025 exploration and 2026 out-of-sample periods. Use when evaluating whether options IV improves futures sizing.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-lsy-q11-pta-iv-position-sizing",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "backtesting",
+      "status": "active",
+      "subcategory": "05.position-orders",
+      "summary_en": "Compares fixed, HV, pure IV, and HV+IV position sizing on a frozen PTA futures trend strategy across 2025–2026 OOS periods.",
+      "summary_zh": "在冻结 PTA 趋势策略上对照固定仓位、HV、纯 IV 与 HV+IV 仓位规则，覆盖多档成本、滞后与 2026 样本外检验。",
+      "tags": [
+        "futures",
+        "pta",
+        "implied-volatility",
+        "position-sizing",
+        "options"
+      ],
+      "url": "https://github.com/quantskills/skill-lsy-q11-pta-iv-position-sizing",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "backtesting",
+        "workflow_stages": [
+          "feature-engineering",
+          "portfolio-construction",
+          "backtesting",
+          "risk"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "03",
+        "subcategory": "03.futures-commodity"
+      },
+      "catalog_status": "approved",
+      "category": "03",
+      "commit_sha": "efb5a56eff219aeaf41bf813a162f11258a8def7",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Compare fundamentally constrained soybean-oil/soybean-meal (Y/M) industry-chain spread trading against pure statistical pairs baselines using frozen protocols and OOS failure-case audits. Use when evaluating fundamental constraints in commodity spread arbitrage.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-lsy-q13-industry-chain-spread-arb",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "backtesting",
+      "status": "active",
+      "subcategory": "03.futures-commodity",
+      "summary_en": "Compares fundamentally constrained soybean oil/meal (Y/M) chain spread arbitrage against pure statistical pairs with OOS failure audits.",
+      "summary_zh": "以豆油 Y 与豆粕 M 产业链价差为样本，对比基本面约束与纯统计配对套利的样本外表现及失效案例。",
+      "tags": [
+        "futures",
+        "soybean-oil",
+        "soybean-meal",
+        "spread-arbitrage",
+        "industry-chain"
+      ],
+      "url": "https://github.com/quantskills/skill-lsy-q13-industry-chain-spread-arb",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "backtesting",
+        "workflow_stages": [
+          "data-ingestion",
+          "feature-engineering",
+          "backtesting",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "03",
+        "subcategory": "03.futures-commodity"
+      },
+      "catalog_status": "approved",
+      "category": "03",
+      "commit_sha": "ac0562976fc0cafeee2264d2d230ee862f0bdd15",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Run a pre-registered, reproducible one-variable ablation testing whether open-interest expansion confirms Chinese commodity and CFFEX futures price trends net of realistic transaction costs. Use when evaluating open-interest confirmation gates on CTA trends.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-lsy-q14-oi-trend-ablation",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "evaluation",
+      "status": "active",
+      "subcategory": "03.futures-commodity",
+      "summary_en": "Pre-registered ablation testing whether open-interest expansion adds net-of-cost value to Chinese commodity and CFFEX futures trends.",
+      "summary_zh": "预注册单变量消融研究：在 36 个商品期货及中金所品种上检验持仓量变化能否为价格趋势带来扣费后增量。",
+      "tags": [
+        "futures",
+        "open-interest",
+        "trend-following",
+        "ablation",
+        "negative-result"
+      ],
+      "url": "https://github.com/quantskills/skill-lsy-q14-oi-trend-ablation",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "evaluation",
+        "workflow_stages": [
+          "factor-generation",
+          "backtesting",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "07",
+        "subcategory": "07.workflow-audit"
+      },
+      "catalog_status": "approved",
+      "category": "07",
+      "commit_sha": "7c9b6408863e048ec8d8db036cca476af2d92a0a",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Audit whether strategy research rankings flip or remain stable when re-evaluated under a unified benchmark protocol using paired period-level returns with zero external dependencies. Use when testing ranking robustness across evaluation methodologies.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-lsy-q15-ranking-flip-framework",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "evaluation",
+      "status": "active",
+      "subcategory": "07.workflow-audit",
+      "summary_en": "Zero-dependency framework auditing whether strategy rankings flip or stay stable when moving from legacy rules to a unified benchmark.",
+      "summary_zh": "零第三方依赖的通用策略排名翻转检查框架，在统一口径下对比旧研究与新基准的策略排序稳定性。",
+      "tags": [
+        "ranking-flip",
+        "benchmark-audit",
+        "research-governance",
+        "strategy-comparison",
+        "zero-dependency"
+      ],
+      "url": "https://github.com/quantskills/skill-lsy-q15-ranking-flip-framework",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "evaluation",
+        "workflow_stages": [
+          "evaluation",
+          "reporting"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "05",
+        "subcategory": "05.paper-live-execution"
+      },
+      "catalog_status": "approved",
+      "category": "05",
+      "commit_sha": "9bbcce1253b9dfd2f63d2647506ab07e3f3e29e2",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Generate research execution schedules comparing ASAP, TWAP, and volume-paced slicing for a futures parent order given pre-release minute history, deadline, and risk budget. Use when analyzing regime-dependent futures execution scheduling.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-lsy-q16-futures-execution-regimes",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "execution",
+      "status": "active",
+      "subcategory": "05.paper-live-execution",
+      "summary_en": "Generates futures parent-order execution research schedules choosing among ASAP, TWAP, and volume-paced slicing by market regime.",
+      "summary_zh": "基于期货母单、释放前分钟行情、期限与风险预算，在 ASAP、TWAP 与按量分批间生成执行调度研究计划。",
+      "tags": [
+        "futures-execution",
+        "twap",
+        "vwap",
+        "asap",
+        "market-impact"
+      ],
+      "url": "https://github.com/quantskills/skill-lsy-q16-futures-execution-regimes",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "execution",
+        "workflow_stages": [
+          "feature-engineering",
+          "execution",
+          "evaluation",
+          "risk"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "03",
+        "subcategory": "03.futures-commodity"
+      },
+      "catalog_status": "approved",
+      "category": "03",
+      "commit_sha": "1002511257cdae21ff47b462aff1fe9876fbd12c",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Decompose futures strategy returns into night session, day session, and close-to-open gap across 12 varieties and compare full-day, day-only, and overnight-filtered holding under unified costs. Use when auditing futures session return attribution.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-lsy-q23-futures-session-split",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "evaluation",
+      "status": "active",
+      "subcategory": "03.futures-commodity",
+      "summary_en": "Decomposes futures returns into night session, day session, and close-to-open gap to compare holding windows under unified costs.",
+      "summary_zh": "将期货信号收益拆解为夜盘、日盘与闭市跳空三段，在统一成本口径下对比不同持仓窗口与样本外稳定性。",
+      "tags": [
+        "futures",
+        "night-session",
+        "overnight-gap",
+        "return-decomposition",
+        "cost-audit"
+      ],
+      "url": "https://github.com/quantskills/skill-lsy-q23-futures-session-split",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "evaluation",
+        "workflow_stages": [
+          "feature-engineering",
+          "backtesting",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "03",
+        "subcategory": "03.futures-commodity"
+      },
+      "catalog_status": "approved",
+      "category": "03",
+      "commit_sha": "145fec646ec67bd47a8d2f579f2e4df6a3dbfbdd",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Test whether US Corn/Soybean Belt weather anomalies predict DCE soybean meal (M) beyond seasonality, price momentum, and inventory/basis baselines with strict release-time alignment and FDR lag scans. Use when evaluating weather alternative data for agri futures.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-lsy-q26-weather-agri-chain",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "evaluation",
+      "status": "active",
+      "subcategory": "03.futures-commodity",
+      "summary_en": "Tests whether US Soybean Belt weather anomalies add OOS predictive power for DCE soybean meal beyond seasonality and fundamentals.",
+      "summary_zh": "严格对齐气象发布与传导滞后，检验美豆带天气异常相对季节性、价格与供需基线对豆粕期货的样本外增量。",
+      "tags": [
+        "agriculture",
+        "weather-data",
+        "soybean-meal",
+        "alternative-data",
+        "oos-validation"
+      ],
+      "url": "https://github.com/quantskills/skill-lsy-q26-weather-agri-chain",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "evaluation",
+        "workflow_stages": [
+          "data-ingestion",
+          "feature-engineering",
+          "modeling",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "05",
+        "subcategory": "05.strategy-signal"
+      },
+      "catalog_status": "approved",
+      "category": "05",
+      "commit_sha": "18dbe70175824a67c327adf903115f4704c3dea8",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Evaluate whether causal trend denoising reduces false breakouts in SHFE gold (AU) 5-minute CTA strategies while accounting for filter lag, turnover, transaction costs, and 2025/2026 holdout splits. Use when testing causal smoothing filters in CTA systems.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-lsy-q27-causal-trend-denoising-cta",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "backtesting",
+      "status": "active",
+      "subcategory": "05.strategy-signal",
+      "summary_en": "Evaluates whether causal trend denoising reduces SHFE gold (AU) 5-minute CTA false breakouts net of lag, turnover, and fees.",
+      "summary_zh": "在沪金 AU 5 分钟 CTA 策略上检验因果趋势去噪能否减少假突破，综合评估滞后、换手与扣费后跨期表现。",
+      "tags": [
+        "cta",
+        "causal-filtering",
+        "trend-denoising",
+        "gold-futures",
+        "false-breakout"
+      ],
+      "url": "https://github.com/quantskills/skill-lsy-q27-causal-trend-denoising-cta",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "backtesting",
+        "workflow_stages": [
+          "feature-engineering",
+          "backtesting",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "05",
+        "subcategory": "05.position-orders"
+      },
+      "catalog_status": "approved",
+      "category": "05",
+      "commit_sha": "876b860ed2782a75a0170f65cdea667c6775b96e",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Compare Fixed Risk, Volatility Target, Classic Kelly, Fractional Kelly, and KL Distributionally Robust Kelly sizing rules under drawdown, leverage, fee, and liquidation constraints on a frozen signal. Use when auditing Kelly sizing under real market data.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-lsy-q29-kelly-position-sizing",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "portfolio-construction",
+      "status": "active",
+      "subcategory": "05.position-orders",
+      "summary_en": "Benchmarks Fixed Risk, Volatility Target, Classic/Fractional Kelly, and KL-Robust Kelly sizing under drawdown and margin constraints.",
+      "summary_zh": "在冻结信号与真实杠杆、费用及强平约束下，对比固定风险、波动率目标、经典/分数 Kelly 与鲁棒 Kelly 仓位规则。",
+      "tags": [
+        "kelly-criterion",
+        "position-sizing",
+        "drawdown-control",
+        "futures",
+        "distributionally-robust"
+      ],
+      "url": "https://github.com/quantskills/skill-lsy-q29-kelly-position-sizing",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "portfolio-construction",
+        "workflow_stages": [
+          "portfolio-construction",
+          "backtesting",
+          "risk",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "03",
+        "subcategory": "03.futures-commodity"
+      },
+      "catalog_status": "approved",
+      "category": "03",
+      "commit_sha": "62c4a38f0daa6b07c43b78be2e876551e6f6c3fe",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Run and verify an offline, standard-library Chinese commodity intra-sector relative-strength rotation strategy with archived PandaData series, synthetic placebo checks, and automated tests. Use when testing intra-sector commodity rotation signals.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-lsy-q30-commodity-sector-rotation",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "backtesting",
+      "status": "active",
+      "subcategory": "03.futures-commodity",
+      "summary_en": "Offline-reproducible Chinese commodity intra-sector relative-strength rotation study with archived PandaData feeds and placebo checks.",
+      "summary_zh": "可离线运行的商品期货板块内相对强弱轮动研究包，含真实 PandaData 追溯行情、合成对照与自动核验脚本。",
+      "tags": [
+        "commodities",
+        "sector-rotation",
+        "relative-strength",
+        "futures",
+        "offline-reproducible"
+      ],
+      "url": "https://github.com/quantskills/skill-lsy-q30-commodity-sector-rotation",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "backtesting",
+        "workflow_stages": [
+          "feature-engineering",
+          "portfolio-construction",
+          "backtesting",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "03",
+        "subcategory": "03.futures-commodity"
+      },
+      "catalog_status": "approved",
+      "category": "03",
+      "commit_sha": "16e0e6fc64167399d6136a088cb5b43de1eca630",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Evaluate long China equity index futures (IC/IM) basis management, maturity allocation, and roll rules across 24 frozen configurations using actual listed monthly contracts and machine-readable evidence. Use when researching index-futures roll and basis enhancement.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-lsy-qs-index-futures-basis-research",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "backtesting",
+      "status": "active",
+      "subcategory": "03.futures-commodity",
+      "summary_en": "Evaluates long China index futures (IC/IM) basis management, maturity allocation, and 24 frozen roll configurations on listed contracts.",
+      "summary_zh": "基于真实挂牌逐月合约研究 IC/IM 股指期货多头基差管理、期限配置与 24 组冻结换月方案的指数增强效果。",
+      "tags": [
+        "index-futures",
+        "basis",
+        "roll-yield",
+        "ic-im",
+        "index-enhancement"
+      ],
+      "url": "https://github.com/quantskills/skill-lsy-qs-index-futures-basis-research",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "backtesting",
+        "workflow_stages": [
+          "data-ingestion",
+          "portfolio-construction",
+          "backtesting",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "03",
+        "subcategory": "03.macro-cross-asset"
+      },
+      "catalog_status": "approved",
+      "category": "03",
+      "commit_sha": "5578bbb0b693c3a032fe3a60b7e3d4092f8af566",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Diagnose ChinaBond dense treasury YTM curves (0-50Y), map curve scenarios into real-month TS/TF/T/TL treasury futures baskets, screen candidate CTDs via model IRR, and compute DV01-neutral signed leg ratios. Use when analyzing China treasury curve trades.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-lsy-qs-rates-curve-on-demand",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "reporting",
+      "status": "active",
+      "subcategory": "03.macro-cross-asset",
+      "summary_en": "Diagnoses ChinaBond dense treasury yield curves, screens candidate CTDs via model IRR, and outputs DV01-neutral TS/TF/T/TL leg ratios.",
+      "summary_zh": "按需诊断中债国债密集收益率曲线，结合国债期货交割篮子与模型 IRR 选候选 CTD，输出 DV01 中性配比。",
+      "tags": [
+        "treasury-futures",
+        "yield-curve",
+        "ctd",
+        "dv01-neutral",
+        "rates"
+      ],
+      "url": "https://github.com/quantskills/skill-lsy-qs-rates-curve-on-demand",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "reporting",
+        "workflow_stages": [
+          "data-ingestion",
+          "modeling",
+          "reporting"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "06",
+        "subcategory": "06.investor-research-models"
+      },
+      "catalog_status": "approved",
+      "category": "06",
+      "commit_sha": "a319bd7c4e0f0e4f0d57277ee4c8851e34644dc5",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Screen and score A-share growth equities using Peter Lynch PEG valuation, earnings growth, cash-flow quality, optional analyst consensus, risk gates, and lightweight backtests. Use when running PEG growth stock screening or querying pre-built scores.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-lynch-peg-hunter",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "factor-screening",
+      "status": "active",
+      "subcategory": "06.investor-research-models",
+      "summary_en": "Screens and scores A-share growth stocks using Peter Lynch PEG valuation, earnings growth, cash-flow quality, and risk gates.",
+      "summary_zh": "基于彼得·林奇 PEG 估值、盈利成长、现金流质量与风险阻断规则进行 A 股成长股筛选、评分与轻量回测。",
+      "tags": [
+        "peter-lynch",
+        "peg-ratio",
+        "growth-investing",
+        "a-share",
+        "fundamental-screening"
+      ],
+      "url": "https://github.com/quantskills/skill-lynch-peg-hunter",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "factor-screening",
+        "workflow_stages": [
+          "data-ingestion",
+          "factor-screening",
+          "backtesting",
+          "evaluation"
         ]
       },
       "evaluation": null
@@ -11736,6 +13496,113 @@
     },
     {
       "catalog": {
+        "category": "03",
+        "subcategory": "03.options-convertible-bond"
+      },
+      "catalog_status": "approved",
+      "category": "03",
+      "commit_sha": "b4561b112bf8bb6fb5e36b74374b945822a6e4e7",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Monitor China preferred stocks with multi-dimensional reports covering dividend yields, DDM valuation, issuer aggregation, liquidity, credit ratings, and bank AT1 conversion risks via PandaData. Use when analyzing preferred shares or bank capital tools.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-preferred-stock-monitor",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "monitoring",
+      "status": "active",
+      "subcategory": "03.options-convertible-bond",
+      "summary_en": "Monitors China preferred stocks across dividend yield, DDM valuation, issuer exposure, liquidity, credit ratings, and AT1 conversion risk.",
+      "summary_zh": "基于 PandaData 监控中国全市场优先股股息率、DDM 估值、发行主体、成交活跃度、信用评级与 AT1 转股风险。",
+      "tags": [
+        "preferred-stock",
+        "dividend-yield",
+        "credit-rating",
+        "at1-risk",
+        "fixed-income"
+      ],
+      "url": "https://github.com/quantskills/skill-preferred-stock-monitor",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "monitoring",
+        "workflow_stages": [
+          "data-ingestion",
+          "monitoring",
+          "risk",
+          "reporting"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "07",
+        "subcategory": "07.workflow-audit"
+      },
+      "catalog_status": "approved",
+      "category": "07",
+      "commit_sha": "fac651123be446898cfb24a8e26f4b6f1f48a865",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Freeze task suites and prompt or agent workflow versions to compare repeated run records locally for output quality, tool-call validity, variability, latency, and cost regressions. Use when auditing prompt or model upgrades before rollout.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-prompt-workflow-regression",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "evaluation",
+      "status": "active",
+      "subcategory": "07.workflow-audit",
+      "summary_en": "Audits prompt and agent-workflow iterations locally by comparing repeated run records for quality, variability, latency, and cost regressions.",
+      "summary_zh": "冻结任务集与提示词/工作流版本，在本地对比多次运行记录的质量、工具参数正确率、稳定性与成本回归。",
+      "tags": [
+        "prompt-engineering",
+        "regression-testing",
+        "workflow-audit",
+        "llm-eval",
+        "stability"
+      ],
+      "url": "https://github.com/quantskills/skill-prompt-workflow-regression",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "evaluation",
+        "workflow_stages": [
+          "evaluation",
+          "monitoring",
+          "reporting"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
         "category": "05",
         "subcategory": "05.transaction-costs"
       },
@@ -12617,6 +14484,59 @@
         "recommendation_rank": null,
         "recommendation_group": null
       }
+    },
+    {
+      "catalog": {
+        "category": "01",
+        "subcategory": "01.warehouse-cache"
+      },
+      "catalog_status": "approved",
+      "category": "01",
+      "commit_sha": "d79e113be8f95dd4b09b10c641a2474065fdffec",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Build pure-Python quantitative research DAGs with deterministic cache keys, date-incremental recomputation, retries, checkpoint resume, and auditable run reports. Use when orchestrating repeatable research pipelines with incremental caching.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-research-dag-cache",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "orchestration",
+      "status": "active",
+      "subcategory": "01.warehouse-cache",
+      "summary_en": "Pure-Python quantitative research DAG executor with stable cache keys, date-incremental updates, checkpoint resume, and audit reports.",
+      "summary_zh": "纯 Python 量化研究计算 DAG 与增量缓存工具，支持依赖图、稳定缓存键、日期增量重算、断点恢复与审计报告。",
+      "tags": [
+        "dag",
+        "incremental-cache",
+        "quant-pipeline",
+        "reproducibility",
+        "audit-log"
+      ],
+      "url": "https://github.com/quantskills/skill-research-dag-cache",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "orchestration",
+        "workflow_stages": [
+          "data-ingestion",
+          "orchestration",
+          "monitoring"
+        ]
+      },
+      "evaluation": null
     },
     {
       "catalog": {
@@ -14101,6 +16021,60 @@
     },
     {
       "catalog": {
+        "category": "04",
+        "subcategory": "04.flow-crowding"
+      },
+      "catalog_status": "approved",
+      "category": "04",
+      "commit_sha": "cbdbf928c148256bbfce00057a5d0b8863c93149",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Measure A-share retail speculative sentiment using the Student Index (shoeshine-boy contrarian indicator) from Eastmoney Guba and social discussion keywords with an HTML dashboard. Use when monitoring retail euphoria or contrarian sentiment signals.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-student-index",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "monitoring",
+      "status": "active",
+      "subcategory": "04.flow-crowding",
+      "summary_en": "Computes a contrarian A-share retail sentiment index (Student Index) from Guba and social discussions with an HTML dashboard.",
+      "summary_zh": "基于擦鞋童理论分析股吧与社交平台学生群体投资讨论，计算 A 股散户反向情绪指数并生成可视化看板。",
+      "tags": [
+        "retail-sentiment",
+        "contrarian-indicator",
+        "guba",
+        "a-share",
+        "crowding"
+      ],
+      "url": "https://github.com/quantskills/skill-student-index",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "monitoring",
+        "workflow_stages": [
+          "data-ingestion",
+          "feature-engineering",
+          "monitoring",
+          "reporting"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
         "category": "07",
         "subcategory": "07.survivorship-bias"
       },
@@ -14307,6 +16281,59 @@
     {
       "catalog": {
         "category": "06",
+        "subcategory": "06.statistical-ml-models"
+      },
+      "catalog_status": "approved",
+      "category": "06",
+      "commit_sha": "d761a932f96708a6caa4c240044a33123f278a11",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Forecast return volatility with ARCH/GARCH models and run cointegration-based statistical arbitrage pairs-trading backtests with PandaData validation scripts. Use when modeling conditional heteroskedasticity or testing mean-reverting pairs strategies.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-timeseries-stat-arb",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "modeling",
+      "status": "active",
+      "subcategory": "06.statistical-ml-models",
+      "summary_en": "Time-series modeling suite combining ARCH/GARCH volatility forecasting and cointegration pairs-trading backtests with validation scripts.",
+      "summary_zh": "结合 ARCH/GARCH 波动率预测与协整配对交易回测的时间序列统计套利研究技能集，含 PandaData 验证脚本。",
+      "tags": [
+        "time-series",
+        "garch",
+        "volatility-forecasting",
+        "pairs-trading",
+        "stat-arb"
+      ],
+      "url": "https://github.com/quantskills/skill-timeseries-stat-arb",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "modeling",
+        "workflow_stages": [
+          "modeling",
+          "backtesting",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "06",
         "subcategory": "06.investor-research-models"
       },
       "catalog_status": "approved",
@@ -14413,6 +16440,60 @@
         "recommendation_rank": null,
         "recommendation_group": null
       }
+    },
+    {
+      "catalog": {
+        "category": "05",
+        "subcategory": "05.performance-attribution"
+      },
+      "catalog_status": "approved",
+      "category": "05",
+      "commit_sha": "c7ec3214bab55fc31cb58c891319d184571b3108",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Analyze a trader's own execution history (CSV/XLSX/broker exports) to diagnose disposition effect, overtrading, return chasing, and loss-driven position escalation with longitudinal comparison. Use when auditing personal trading behavior biases.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-trading-behavior-diagnostics",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "evaluation",
+      "status": "active",
+      "subcategory": "05.performance-attribution",
+      "summary_en": "Diagnoses disposition effect, overtrading, return chasing, and loss-driven sizing escalation from a trader's own execution logs.",
+      "summary_zh": "解析个人成交记录并诊断处置效应、过度交易、追涨杀跌与亏后加仓等行为偏差，支持多次复盘纵向对比。",
+      "tags": [
+        "behavioral-finance",
+        "disposition-effect",
+        "trade-review",
+        "overtrading",
+        "diagnostics"
+      ],
+      "url": "https://github.com/quantskills/skill-trading-behavior-diagnostics",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "evaluation",
+        "workflow_stages": [
+          "data-quality",
+          "evaluation",
+          "risk",
+          "reporting"
+        ]
+      },
+      "evaluation": null
     },
     {
       "catalog": {
@@ -15123,7 +17204,7 @@
   "compatibility_edges": [],
   "evaluations": {
     "mode": "shadow",
-    "snapshot_digest": "d1bfef92dc0c8d06a02a067ab7ef876175746f4eaa5f93082d6ddbd06dc6fb2e",
+    "snapshot_digest": "fb0229bfa21bef2a43f9ad81950009818d44f6e370489114bf9c9bf23cd6f174",
     "score_record_count": 217,
     "recommended_record_count": 28,
     "recommendation_policy": "shadow-category-quartile.v1"
