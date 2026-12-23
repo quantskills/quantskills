@@ -17204,7 +17204,7 @@
   "compatibility_edges": [],
   "evaluations": {
     "mode": "shadow",
-    "snapshot_digest": "fb0229bfa21bef2a43f9ad81950009818d44f6e370489114bf9c9bf23cd6f174",
+    "snapshot_digest": "7e6bf8f52b96fcea0a0a49a9f194c2f788634da45e97e59d7791e4ab6f67c74b",
     "score_record_count": 217,
     "recommended_record_count": 28,
     "recommendation_policy": "shadow-category-quartile.v1"
