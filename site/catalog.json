@@ -1,5 +1,5 @@
 {
-  "snapshot_id": "sha256:486e04d55a9c597a6ffdebcc1667934296510b95667ae466f6375e53d8e534ec",
+  "snapshot_id": "sha256:c1ddb1314a5e7bd96ab066aff3515ae29374af61916c063ade0c0b99ed3eeafd",
   "taxonomy": {
     "categories": {
       "10": {
@@ -856,7 +856,7 @@
       },
       "catalog_status": "approved",
       "category": "09",
-      "commit_sha": "9f0f184106c0ae0436f8af115c2bb61153ac482d",
+      "commit_sha": "bf67b17cacbe28c4c8609ab38d1066c13d93226a",
       "declaration_file": "AGENTS.md",
       "declaration_status": "legacy",
       "default_branch": "main",
@@ -864,7 +864,7 @@
       "health": "frozen-declaration-only",
       "interface": null,
       "interface_status": "pending-maintainer",
-      "last_validated": "2026-09-01",
+      "last_validated": "2026-12-23",
       "license": "GPL-3.0-only",
       "maintainer_type": "community",
       "name": "agent-earnings-surprise-hunter",
@@ -892,7 +892,7 @@
         "mode": "shadow",
         "source_publication": "publication.v12.13.on-demand",
         "evaluated_commit_sha": "9f0f184106c0ae0436f8af115c2bb61153ac482d",
-        "current_commit": true,
+        "current_commit": false,
         "behavior": 99.19,
         "quality": 35,
         "token": 46.14,
@@ -4817,7 +4817,7 @@
       },
       "catalog_status": "approved",
       "category": "06",
-      "commit_sha": "1733a8a9f7653ef0063b56a2221c7f82df759e1c",
+      "commit_sha": "9ddd4f08a560b13fd3f4af2c066e4b255bbee653",
       "declaration_file": "SKILL.md",
       "declaration_status": "legacy",
       "default_branch": "main",
@@ -4825,7 +4825,7 @@
       "health": "frozen-declaration-only",
       "interface": null,
       "interface_status": "pending-maintainer",
-      "last_validated": "2026-09-01",
+      "last_validated": "2026-12-23",
       "license": "GPL-3.0-only",
       "maintainer_type": "community",
       "name": "skill-dl-tcn-shortterm",
@@ -4853,7 +4853,7 @@
         "mode": "shadow",
         "source_publication": "publication.v12.13",
         "evaluated_commit_sha": "1733a8a9f7653ef0063b56a2221c7f82df759e1c",
-        "current_commit": true,
+        "current_commit": false,
         "behavior": 92.38,
         "quality": 75.62,
         "token": 41.3,
@@ -17204,7 +17204,7 @@
   "compatibility_edges": [],
   "evaluations": {
     "mode": "shadow",
-    "snapshot_digest": "7e6bf8f52b96fcea0a0a49a9f194c2f788634da45e97e59d7791e4ab6f67c74b",
+    "snapshot_digest": "981c8ed3a20b496c22ec7d96b59e94cabfc8be3a87e1e75a9422ce4a756458b0",
     "score_record_count": 217,
     "recommended_record_count": 28,
     "recommendation_policy": "shadow-category-quartile.v1"
