@@ -1,5 +1,5 @@
 {
-  "snapshot_id": "sha256:3b62a921f5f66d554bbf958001432ad5bdf56ce558ba88bec45b3e3f07cb1e18",
+  "snapshot_id": "sha256:e332a708ab8a3f82e9a46e8bc9d17851632da5d85a96aaf42eb630753eacb841",
   "taxonomy": {
     "categories": {
       "10": {
@@ -1799,6 +1799,109 @@
     },
     {
       "catalog": {
+        "category": "04",
+        "subcategory": "04.regulatory-compliance"
+      },
+      "catalog_status": "approved",
+      "category": "04",
+      "commit_sha": "0a937f04d8c60854fc80601eb0aa164b4833f2f2",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "PandaData-only, point-in-time A-share accounting red-flag detector covering seven forensic rules (cash conversion, receivables/inventory divergence, accruals, gross-margin anomaly, profit-revenue divergence, multi-year cash-conversion deterioration) with three-state flags, fail-closed coverage and evidence freshness, financial-industry exclusion, additive industry-relative (peer) context that never changes a verdict, and auditable JSON/Parquet evidence. Use when an agent needs an accounting-quality screen, historical signal reconstruction or forward-return research without future information.",
+      "health": "warning",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-accounting-red-flag-detector",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "risk",
+      "status": "active",
+      "subcategory": "04.regulatory-compliance",
+      "summary_en": "Screens A-share filings for seven accounting red flags using point-in-time evidence and identifies missing inputs.",
+      "summary_zh": "按财报披露时点核查 A 股公司的七类会计风险，标明证据缺口。",
+      "tags": [
+        "a-share",
+        "accounting",
+        "red-flags",
+        "forensic",
+        "point-in-time",
+        "screener"
+      ],
+      "url": "https://github.com/quantskills/skill-accounting-red-flag-detector",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "risk",
+        "workflow_stages": [
+          "data-ingestion",
+          "risk",
+          "reporting"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "02",
+        "subcategory": "02.factor-selection"
+      },
+      "catalog_status": "approved",
+      "category": "02",
+      "commit_sha": "fd7d8da6ae042fa0089c183911599e03c423c47c",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Select exemplar factors with train-only Affinity Propagation on a declared similarity matrix. Use when an agent needs data-driven exemplar selection without predeclaring the number of clusters. Do not tune preference or damping on OOS results or accept a non-converged solution silently.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-affinity-propagation-factor-clustering",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "factor-screening",
+      "status": "active",
+      "subcategory": "02.factor-selection",
+      "summary_en": "Train-only Affinity Propagation for direct exemplar factor selection.",
+      "summary_zh": "使用训练期因子相似度矩阵执行 Affinity Propagation 直接选择 exemplar 因子。",
+      "tags": [
+        "factor-selection",
+        "affinity-propagation",
+        "exemplar",
+        "representative-factor"
+      ],
+      "url": "https://github.com/quantskills/skill-affinity-propagation-factor-clustering",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "factor-screening",
+        "workflow_stages": [
+          "factor-screening",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
         "category": "03",
         "subcategory": "03.futures-commodity"
       },
@@ -2242,6 +2345,59 @@
         "recommendation_rank": null,
         "recommendation_group": null
       }
+    },
+    {
+      "catalog": {
+        "category": "08",
+        "subcategory": "08.news-disclosures"
+      },
+      "catalog_status": "approved",
+      "category": "08",
+      "commit_sha": "6d5c150ebb8ab463106810f7b462aac5cca3d87b",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "公司公告利好利空打分 agent。当用户给出 A 股公告（标题或标题+正文），或要求\"对公告利好利空打分/公告情感分析/判断某条公告是利好还是利空\"时触发。输出每条公告的分数（-100 强利空 ~ +100 强利好）+ 方向（利好/利空/中性）+ 一句话理由，并按个股聚合出利好/利空榜单。",
+      "health": "warning",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-announcement-scoring",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "reporting",
+      "status": "active",
+      "subcategory": "08.news-disclosures",
+      "summary_en": "Uses rules and a language model to assess the direction and strength of A-share announcements and explain each score.",
+      "summary_zh": "结合规则与语言模型评估 A 股公司公告的影响方向、强度和理由。",
+      "tags": [
+        "quant",
+        "announcement",
+        "sentiment",
+        "scoring",
+        "llm"
+      ],
+      "url": "https://github.com/quantskills/skill-announcement-scoring",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "reporting",
+        "workflow_stages": [
+          "data-ingestion",
+          "evaluation",
+          "reporting"
+        ]
+      },
+      "evaluation": null
     },
     {
       "catalog": {
@@ -2787,6 +2943,57 @@
         "recommendation_rank": 1,
         "recommendation_group": "skill:07"
       }
+    },
+    {
+      "catalog": {
+        "category": "02",
+        "subcategory": "02.factor-selection"
+      },
+      "catalog_status": "approved",
+      "category": "02",
+      "commit_sha": "1601c9dac53351cc2435017965fe7ca70fe87ad4",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Select representative factors with train-only Birch subclustering and an explicitly declared global merge step. Use when an agent needs memory-aware incremental clustering for a large factor embedding. Do not hide Birch threshold sensitivity or silently merge subclusters with an undeclared method.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-birch-factor-clustering",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "factor-screening",
+      "status": "active",
+      "subcategory": "02.factor-selection",
+      "summary_en": "Train-only Birch subclustering followed by Ward merging for representative factor selection.",
+      "summary_zh": "使用训练期因子曲线 embedding 执行 Birch 子簇聚类并用 Ward 合并到候选规模。",
+      "tags": [
+        "factor-selection",
+        "birch",
+        "hierarchical-clustering",
+        "representative-factor"
+      ],
+      "url": "https://github.com/quantskills/skill-birch-factor-clustering",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "factor-screening",
+        "workflow_stages": [
+          "factor-screening",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
     },
     {
       "catalog": {
@@ -3402,6 +3609,57 @@
     },
     {
       "catalog": {
+        "category": "02",
+        "subcategory": "02.factor-selection"
+      },
+      "catalog_status": "approved",
+      "category": "02",
+      "commit_sha": "5f9e1859854706158f08e199c6899af80b177ddf",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Select stable representative factors by aggregating multiple train-only partitions into a consensus matrix. Use when an agent needs factor groups that are stable across multiple predeclared clustering methods or seeds. Do not add or remove base partitions after inspecting validation or OOS performance.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-consensus-factor-clustering",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "factor-screening",
+      "status": "active",
+      "subcategory": "02.factor-selection",
+      "summary_en": "Train-only consensus clustering across multiple methods for stable representative factor selection.",
+      "summary_zh": "聚合多种训练期聚类结果生成共识矩阵并重新聚类，选择稳定的真实代表因子。",
+      "tags": [
+        "factor-selection",
+        "consensus-clustering",
+        "stability",
+        "representative-factor"
+      ],
+      "url": "https://github.com/quantskills/skill-consensus-factor-clustering",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "factor-screening",
+        "workflow_stages": [
+          "factor-screening",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
         "category": "07",
         "subcategory": "07.workflow-audit"
       },
@@ -3840,6 +4098,60 @@
         "recommendation_rank": null,
         "recommendation_group": null
       }
+    },
+    {
+      "catalog": {
+        "category": "08",
+        "subcategory": "08.event-calendar"
+      },
+      "catalog_status": "approved",
+      "category": "08",
+      "commit_sha": "a8ff7a91ab4eeee1185e743713151608f5b34e1d",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "A-share disclosure calendar and earnings-forecast consistency audit skill using Pandadata disclosure dates, fina forecast and performance.",
+      "health": "warning",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-disclosure-calendar",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [
+        "skill-pandadata-api"
+      ],
+      "stage": "monitoring",
+      "status": "active",
+      "subcategory": "08.event-calendar",
+      "summary_en": "Compares A-share filing dates, earnings forecasts and preliminary results to flag delays and inconsistent disclosures.",
+      "summary_zh": "对照 A 股定期报告、业绩预告和业绩快报，检查披露延期和口径差异。",
+      "tags": [
+        "a-share",
+        "disclosure",
+        "forecast",
+        "pandadata"
+      ],
+      "url": "https://github.com/quantskills/skill-disclosure-calendar",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "monitoring",
+        "workflow_stages": [
+          "data-ingestion",
+          "monitoring",
+          "reporting"
+        ]
+      },
+      "evaluation": null
     },
     {
       "catalog": {
@@ -4776,6 +5088,105 @@
         "recommendation_rank": null,
         "recommendation_group": null
       }
+    },
+    {
+      "catalog": {
+        "category": "02",
+        "subcategory": "02.factor-generation"
+      },
+      "catalog_status": "approved",
+      "category": "02",
+      "commit_sha": "d62bc797ca3397a060f28309b912619979c577ea",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Compute deterministic Factor Calendar formula values from long-form daily market and point-in-time fundamental data. Use when an agent needs selected or full Factors Directory formula columns, wide or long factor files, and skipped-factor metadata without LLM evaluation, IC calculation, signal direction, or backtesting.",
+      "health": "warning",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-factor-calendar-formulas",
+      "platforms": [
+        "codex"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "factor-generation",
+      "status": "stable",
+      "subcategory": "02.factor-generation",
+      "summary_en": "Computes 241 Factor Calendar formulas from daily market data and point-in-time fundamentals.",
+      "summary_zh": "利用日频行情和按披露时点可得的基本面数据复现因子日历的 241 个公式。",
+      "tags": [
+        "factor-library",
+        "factor-calendar",
+        "market-data",
+        "fundamental-data",
+        "factor-formulas"
+      ],
+      "url": "https://github.com/quantskills/skill-factor-calendar-formulas",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "factor-generation",
+        "workflow_stages": [
+          "data-ingestion",
+          "factor-generation"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "02",
+        "subcategory": "02.factor-selection"
+      },
+      "catalog_status": "approved",
+      "category": "02",
+      "commit_sha": "d853fde839660a8d75031c37f43ace5dd01edd16",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Audit a factor panel and select factors that satisfy declared coverage, finite-value, and key-integrity thresholds. Use when an agent needs a reproducible data-quality gate before factor selection or modeling. Do not use labels, validation performance, or OOS outcomes to decide which factors pass.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-factor-coverage-filter",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "data-quality",
+      "status": "active",
+      "subcategory": "02.factor-selection",
+      "summary_en": "Factor coverage and data-integrity screening before downstream factor research.",
+      "summary_zh": "在因子研究前检查数据覆盖率、有限值、日期覆盖和横截面完整性的因子筛选技能。",
+      "tags": [
+        "factor-selection",
+        "data-quality",
+        "coverage",
+        "anti-leakage"
+      ],
+      "url": "https://github.com/quantskills/skill-factor-coverage-filter",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "data-quality",
+        "workflow_stages": [
+          "data-quality",
+          "factor-screening"
+        ]
+      },
+      "evaluation": null
     },
     {
       "catalog": {
@@ -6017,6 +6428,64 @@
     },
     {
       "catalog": {
+        "category": "04",
+        "subcategory": "04.liquidity-risk"
+      },
+      "catalog_status": "approved",
+      "category": "04",
+      "commit_sha": "29f036ff232baf9bb2b64e7c4546bdb57113744c",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "期货策略容量边界：对一个冻结的期货策略，在一组资金档上逐项检查资金下限、具体合约日内窗口参与率、平方根冲击成本、换月旧腿压力、保证金跑道（平仓天数对比追保天数）和持仓占比，给出安全/条件/高风险/失效分区、最先失效的约束和假设误差分析，并与股票 ADV 容量框架对照。Use when a futures strategy needs a capacity range instead of a single fake capital limit, or when asking where scaling up capital breaks a CTA. Research and education only, not investment advice.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-futures-capacity-boundary",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [
+        "skill-strategy-capacity-tca"
+      ],
+      "stage": "risk",
+      "status": "active",
+      "subcategory": "04.liquidity-risk",
+      "summary_en": "Estimates futures strategy capacity from participation, impact costs, contract rolls and margin headroom across capital levels.",
+      "summary_zh": "按资金规模检验期货策略的参与率、冲击成本、换月压力和保证金余量，估计策略容量区间。",
+      "tags": [
+        "futures",
+        "capacity",
+        "participation",
+        "roll",
+        "margin",
+        "market-impact",
+        "pandadata"
+      ],
+      "url": "https://github.com/quantskills/skill-futures-capacity-boundary",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "risk",
+        "workflow_stages": [
+          "data-ingestion",
+          "evaluation",
+          "risk",
+          "reporting"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
         "category": "02",
         "subcategory": "02.factor-evaluation"
       },
@@ -6456,6 +6925,57 @@
     },
     {
       "catalog": {
+        "category": "02",
+        "subcategory": "02.factor-selection"
+      },
+      "catalog_status": "approved",
+      "category": "02",
+      "commit_sha": "d24b7fa5f078dcbca3e3c8e6793a323dd6d73bce",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Select representative factors with a train-only Gaussian Mixture model on a declared factor embedding. Use when an agent needs probabilistic factor clusters and membership uncertainty. Do not interpret mixture probabilities as predictive probabilities or ignore covariance singularity failures.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-gaussian-mixture-factor-clustering",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "factor-screening",
+      "status": "active",
+      "subcategory": "02.factor-selection",
+      "summary_en": "Train-only diagonal-covariance Gaussian Mixture clustering for representative factor selection.",
+      "summary_zh": "使用训练期因子曲线 PCA embedding 执行 Gaussian Mixture 聚类并选择真实代表因子。",
+      "tags": [
+        "factor-selection",
+        "gaussian-mixture",
+        "gmm",
+        "representative-factor"
+      ],
+      "url": "https://github.com/quantskills/skill-gaussian-mixture-factor-clustering",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "factor-screening",
+        "workflow_stages": [
+          "factor-screening",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
         "category": "03",
         "subcategory": "03.futures-commodity"
       },
@@ -6730,6 +7250,57 @@
     },
     {
       "catalog": {
+        "category": "02",
+        "subcategory": "02.factor-selection"
+      },
+      "catalog_status": "approved",
+      "category": "02",
+      "commit_sha": "14507f578544419e124d53c73bd28bd98c0d08c5",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Select real factor medoids with deterministic greedy K-Medoids on train-only distances. Use when an agent needs interpretable representatives that minimize within-cluster dissimilarity. Do not emit synthetic centroids or use validation and OOS performance to initialize medoids.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-greedy-kmedoids",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "factor-screening",
+      "status": "active",
+      "subcategory": "02.factor-selection",
+      "summary_en": "Deterministic train-only greedy K-Medoids selection of real factor medoids.",
+      "summary_zh": "使用训练期距离矩阵执行确定性 Greedy K-Medoids，保留真实因子。",
+      "tags": [
+        "factor-selection",
+        "k-medoids",
+        "medoid",
+        "deterministic"
+      ],
+      "url": "https://github.com/quantskills/skill-greedy-kmedoids",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "factor-screening",
+        "workflow_stages": [
+          "factor-screening",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
         "category": "04",
         "subcategory": "04.portfolio-stress"
       },
@@ -6783,6 +7354,210 @@
         "recommendation_rank": null,
         "recommendation_group": null
       }
+    },
+    {
+      "catalog": {
+        "category": "02",
+        "subcategory": "02.factor-selection"
+      },
+      "catalog_status": "approved",
+      "category": "02",
+      "commit_sha": "4eeb656ed99cea8cb4e6c48461e55c06193dac0c",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Find train-only density-based factor clusters and explicitly retain or reject outlier factors. Use when an agent needs variable-density factor clusters with an explicit noise class. Do not force every factor into a cluster or silently discard factors labeled as noise.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-hdbscan-factor-clustering",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "factor-screening",
+      "status": "active",
+      "subcategory": "02.factor-selection",
+      "summary_en": "Train-only HDBSCAN density clustering for factor clusters and outliers.",
+      "summary_zh": "使用训练期因子曲线 embedding 执行 HDBSCAN 密度聚类并识别离群因子。",
+      "tags": [
+        "factor-selection",
+        "hdbscan",
+        "density-clustering",
+        "outlier"
+      ],
+      "url": "https://github.com/quantskills/skill-hdbscan-factor-clustering",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "factor-screening",
+        "workflow_stages": [
+          "factor-screening",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "02",
+        "subcategory": "02.factor-selection"
+      },
+      "catalog_status": "approved",
+      "category": "02",
+      "commit_sha": "6b0e33e1ccb21279b49d6dd72a8cb76b91c5c66e",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Select representative factors with train-only average-linkage agglomerative clustering. Use when an agent needs balanced hierarchical factor clustering based on pairwise average distances. Do not use this skill when complete-linkage, Ward geometry, or a density-based outlier model is required.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-hierarchical-average-linkage",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "factor-screening",
+      "status": "active",
+      "subcategory": "02.factor-selection",
+      "summary_en": "Train-only average-linkage agglomerative clustering for representative factor selection.",
+      "summary_zh": "使用训练期 IC 与 layer-spread 曲线执行 Average-linkage 凝聚性层次聚类。",
+      "tags": [
+        "factor-selection",
+        "hierarchical-clustering",
+        "agglomerative",
+        "average-linkage"
+      ],
+      "url": "https://github.com/quantskills/skill-hierarchical-average-linkage",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "factor-screening",
+        "workflow_stages": [
+          "factor-screening",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "02",
+        "subcategory": "02.factor-selection"
+      },
+      "catalog_status": "approved",
+      "category": "02",
+      "commit_sha": "7d06fdc01a542bab35bf186b020139409856c93e",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Select representative factors with train-only complete-linkage agglomerative clustering. Use when an agent needs compact hierarchical clusters controlled by the largest within-merge distance. Do not substitute average linkage or Ward linkage without changing the declared method and distance assumptions.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-hierarchical-complete-linkage",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "factor-screening",
+      "status": "active",
+      "subcategory": "02.factor-selection",
+      "summary_en": "Train-only complete-linkage agglomerative clustering for representative factor selection.",
+      "summary_zh": "使用训练期距离矩阵执行 Complete-linkage 凝聚性层次聚类。",
+      "tags": [
+        "factor-selection",
+        "hierarchical-clustering",
+        "agglomerative",
+        "complete-linkage"
+      ],
+      "url": "https://github.com/quantskills/skill-hierarchical-complete-linkage",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "factor-screening",
+        "workflow_stages": [
+          "factor-screening",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "02",
+        "subcategory": "02.factor-selection"
+      },
+      "catalog_status": "approved",
+      "category": "02",
+      "commit_sha": "17773af8e2377599bba33ddbeb904a5c281719f9",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Select representative factors with train-only Ward hierarchical clustering on a Euclidean-compatible embedding. Use when an agent needs variance-minimizing hierarchical clustering of factor embeddings. Do not apply Ward linkage directly to an arbitrary non-Euclidean precomputed distance matrix.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-hierarchical-ward",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "factor-screening",
+      "status": "active",
+      "subcategory": "02.factor-selection",
+      "summary_en": "Train-only Ward hierarchical clustering on standardized factor curve embeddings.",
+      "summary_zh": "在训练期标准化因子曲线 embedding 上执行 Ward 层次聚类。",
+      "tags": [
+        "factor-selection",
+        "hierarchical-clustering",
+        "ward",
+        "representative-factor"
+      ],
+      "url": "https://github.com/quantskills/skill-hierarchical-ward",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "factor-screening",
+        "workflow_stages": [
+          "factor-screening",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
     },
     {
       "catalog": {
@@ -7888,6 +8663,164 @@
     {
       "catalog": {
         "category": "02",
+        "subcategory": "02.factor-selection"
+      },
+      "catalog_status": "approved",
+      "category": "02",
+      "commit_sha": "35d8ec673c02f09840b7605fd3cb1c210e40f0b7",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Select representative factors with train-only K-Means clustering on a declared factor embedding. Use when an agent needs a fast centroid-based baseline for factor redundancy reduction. Do not claim K-Means supports arbitrary precomputed distances or return synthetic centroids as selected factors.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-kmeans-factor-clustering",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "factor-screening",
+      "status": "active",
+      "subcategory": "02.factor-selection",
+      "summary_en": "Train-only standard K-Means clustering for representative factor selection.",
+      "summary_zh": "使用训练期因子曲线 PCA embedding 执行标准 K-Means 聚类并选择真实代表因子。",
+      "tags": [
+        "factor-selection",
+        "kmeans",
+        "pca-embedding",
+        "representative-factor"
+      ],
+      "url": "https://github.com/quantskills/skill-kmeans-factor-clustering",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "factor-screening",
+        "workflow_stages": [
+          "factor-screening",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "02",
+        "subcategory": "02.factor-selection"
+      },
+      "catalog_status": "approved",
+      "category": "02",
+      "commit_sha": "17c6b669b2681f8058cdbd197d35d87593465e58",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Run resource-aware, train-only factor clustering with explicit missingness and scalability audits for large candidate pools. Use when an agent needs to cluster a factor pool too large for an unbounded dense workflow. Do not silently downsample candidates, truncate dates, or replace the declared method to make a run fit available resources.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-large-pool-factor-clustering",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "factor-screening",
+      "status": "active",
+      "subcategory": "02.factor-selection",
+      "summary_en": "Train-only clustering and representative selection for large factor pools.",
+      "summary_zh": "适用于 732/733 等大规模候选池的训练期聚类去冗余技能。",
+      "tags": [
+        "factor-selection",
+        "large-pool",
+        "clustering",
+        "audit"
+      ],
+      "url": "https://github.com/quantskills/skill-large-pool-factor-clustering",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "factor-screening",
+        "workflow_stages": [
+          "factor-screening",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "04",
+        "subcategory": "04.flow-crowding"
+      },
+      "catalog_status": "approved",
+      "category": "04",
+      "commit_sha": "c37e556871326ba239ad33888c9cf80ea9139ef2",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "LHB seat nature classifier skill. Identifies whether a dragon-tiger list seat is an institution or a famous hot-money (游资), aggregates institution/hot-money/northbound/quant net flows, and backtests whether seat nature predicts future returns.",
+      "health": "warning",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-lhb-seat-classifier",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [
+        "skill-pandadata-api"
+      ],
+      "stage": "feature-engineering",
+      "status": "active",
+      "subcategory": "04.flow-crowding",
+      "summary_en": "Classifies A-share trading seats, aggregates net purchases by participant type and tests their relationship to subsequent returns.",
+      "summary_zh": "区分龙虎榜席位类型，汇总各类席位净买入额，回测席位特征与后续收益的关系。",
+      "tags": [
+        "a-share",
+        "dragon-tiger",
+        "seat",
+        "hotmoney",
+        "strategy",
+        "pandadata"
+      ],
+      "url": "https://github.com/quantskills/skill-lhb-seat-classifier",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "feature-engineering",
+        "workflow_stages": [
+          "data-ingestion",
+          "feature-engineering",
+          "backtesting"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "02",
         "subcategory": "02.factor-generation"
       },
       "catalog_status": "approved",
@@ -7996,6 +8929,106 @@
         "recommendation_rank": null,
         "recommendation_group": null
       }
+    },
+    {
+      "catalog": {
+        "category": "07",
+        "subcategory": "07.workflow-audit"
+      },
+      "catalog_status": "approved",
+      "category": "07",
+      "commit_sha": "bbe96198a5f9520106ca6325f7faecb73eef03c3",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "策略放行协议 agent（策略上线门禁）。当用户给出一个交易策略的回测指标（信号时点/成交时点/t值/p值/超额/换手/成本/样本内外收益/回测池/缩放方式），或要求\"策略上线前检查/策略硬伤检查/放行审核\"时触发。用三态门禁（放行/拒绝/证据不足）检测 6 类硬伤并回到原证据，冻结基线验证检出率/漏报/误伤率。核心脚本 gate.py（纯函数零依赖）。",
+      "health": "warning",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-lsy-e05-strategy-gate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "evaluation",
+      "status": "active",
+      "subcategory": "07.workflow-audit",
+      "summary_en": "Reviews six backtest risks, including look-ahead bias, overfitting and omitted costs, and reports whether the evidence supports release.",
+      "summary_zh": "检查回测中的前视、过拟合、成本遗漏等六类问题，按证据给出放行、拒绝或证据不足的结论。",
+      "tags": [
+        "quant",
+        "strategy",
+        "gate",
+        "backtest",
+        "risk",
+        "deployment"
+      ],
+      "url": "https://github.com/quantskills/skill-lsy-e05-strategy-gate",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "evaluation",
+        "workflow_stages": [
+          "evaluation",
+          "risk",
+          "reporting"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "07",
+        "subcategory": "07.workflow-audit"
+      },
+      "catalog_status": "approved",
+      "category": "07",
+      "commit_sha": "38588277a530344cafa5ba6ab93425972092e7c4",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "失败研究记忆：记录失败假设、条件与证据，建立可检索记忆库；在固定任务/预算下 对照「有记忆 vs 无记忆」的重复率、耗费与新有效发现，并测试误拒有价值变体。 用于回答「失败研究记忆能否减少重复试错」。",
+      "health": "warning",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-lsy-e14-failure-memory",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "evaluation",
+      "status": "active",
+      "subcategory": "07.workflow-audit",
+      "summary_en": "Records failed hypotheses and compares repeated work and false rejections with and without access to prior research.",
+      "summary_zh": "记录失败假设及证据，用对照实验衡量研究记录能否减少重复试错，以及是否误拒有效变体。",
+      "tags": [],
+      "url": "https://github.com/quantskills/skill-lsy-e14-failure-memory",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "evaluation",
+        "workflow_stages": [
+          "evaluation",
+          "reporting"
+        ]
+      },
+      "evaluation": null
     },
     {
       "catalog": {
@@ -8280,6 +9313,52 @@
       },
       "catalog_status": "approved",
       "category": "04",
+      "commit_sha": "bbf4e3faffb011a9c090f4fbb8154a57292bcffc",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Research-only market breadth scanning across five Chinese equity universes using moving-average participation, causal indicators, and validated artifacts.",
+      "health": "warning",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-market-moving-average-width-scanning",
+      "platforms": [
+        "codex",
+        "claude-code",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "monitoring",
+      "status": "active",
+      "subcategory": "04.market-regime",
+      "summary_en": "Tracks market breadth across five Chinese equity universes using the share of stocks above each moving average.",
+      "summary_zh": "统计五类中国股票样本中站上不同均线的股票占比，跟踪市场宽度。",
+      "tags": [],
+      "url": "https://github.com/quantskills/skill-market-moving-average-width-scanning",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "monitoring",
+        "workflow_stages": [
+          "data-ingestion",
+          "monitoring",
+          "reporting"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "04",
+        "subcategory": "04.market-regime"
+      },
+      "catalog_status": "approved",
+      "category": "04",
       "commit_sha": "ce1301568000a7ed4972ec5b305867d59cfba0c7",
       "declaration_file": "SKILL.md",
       "declaration_status": "legacy",
@@ -8329,6 +9408,57 @@
         "recommendation_rank": null,
         "recommendation_group": null
       }
+    },
+    {
+      "catalog": {
+        "category": "02",
+        "subcategory": "02.factor-selection"
+      },
+      "catalog_status": "approved",
+      "category": "02",
+      "commit_sha": "b722a80dac1ad8ac3b3b2fdf345285b73d734b17",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Detect train-only factor communities with Markov Clustering on a declared similarity graph. Use when an agent needs flow-based communities controlled by expansion and inflation parameters. Do not tune graph pruning or inflation using validation or OOS performance.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-markov-factor-clustering",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "factor-screening",
+      "status": "active",
+      "subcategory": "02.factor-selection",
+      "summary_en": "Train-only Markov Clustering on a factor similarity graph.",
+      "summary_zh": "使用训练期因子相似度图执行 Markov 随机游走聚类并选择真实代表因子。",
+      "tags": [
+        "factor-selection",
+        "markov-clustering",
+        "random-walk",
+        "graph"
+      ],
+      "url": "https://github.com/quantskills/skill-markov-factor-clustering",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "factor-screening",
+        "workflow_stages": [
+          "factor-screening",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
     },
     {
       "catalog": {
@@ -8665,6 +9795,48 @@
         "recommendation_rank": null,
         "recommendation_group": null
       }
+    },
+    {
+      "catalog": {
+        "category": "06",
+        "subcategory": "06.statistical-ml-models"
+      },
+      "catalog_status": "approved",
+      "category": "06",
+      "commit_sha": "9b958578c164dfe67745dd5ef5a75accf29a80a3",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Train a standalone BLO-V2 MLP on user-provided multi-horizon financial labels or price data, select on chronological validation, and export cross-sectional prediction signals.",
+      "health": "warning",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-model-label-blo",
+      "platforms": [
+        "codex"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "modeling",
+      "status": "active",
+      "subcategory": "06.statistical-ml-models",
+      "summary_en": "Trains a BLO-V2 model with multiple label horizons, validates it chronologically and exports cross-sectional equity predictions.",
+      "summary_zh": "用多期限收益标签训练 BLO-V2 模型，按时间顺序验证并导出股票横截面预测信号。",
+      "tags": [],
+      "url": "https://github.com/quantskills/skill-model-label-blo",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "modeling",
+        "workflow_stages": [
+          "modeling",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
     },
     {
       "catalog": {
@@ -10245,6 +11417,168 @@
     {
       "catalog": {
         "category": "05",
+        "subcategory": "05.transaction-costs"
+      },
+      "catalog_status": "approved",
+      "category": "05",
+      "commit_sha": "ea23b7ed66c70b5499511191409b5920ea047b81",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Commodity-futures roll-rule comparison BUILD: replays the same frozen 60-day momentum CTA signal under fixed-date, open-interest-confirmed, and gradual three-day rolls, then reports after-cost return, drawdown, roll cost share, and roll-ledger statistics. Use when an agent needs to compare futures roll rules, audit roll cost and roll gaps, reproduce a CTA roll ledger, or explain how roll timing changes real contract PnL rather than paper returns.",
+      "health": "warning",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-q2-roll-cta",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "openclaw",
+        "cursor"
+      ],
+      "project_type": "skill",
+      "requires": [
+        "skill-pandadata-api"
+      ],
+      "stage": "backtesting",
+      "status": "draft",
+      "subcategory": "05.transaction-costs",
+      "summary_en": "Compares net returns, drawdowns and turnover under fixed-date, open-interest and gradual roll rules for one futures momentum signal.",
+      "summary_zh": "固定商品期货动量信号，比较定日、持仓量确认和渐进换月的扣费后收益、回撤与换手。",
+      "tags": [
+        "futures",
+        "roll",
+        "cta",
+        "backtest",
+        "pandadata"
+      ],
+      "url": "https://github.com/quantskills/skill-q2-roll-cta",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "backtesting",
+        "workflow_stages": [
+          "backtesting",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "02",
+        "subcategory": "02.factor-evaluation"
+      },
+      "catalog_status": "approved",
+      "category": "02",
+      "commit_sha": "4491c497fbedfad062ad8d285847aa7b9ffa7040",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Futures seat-position Alpha: computes F1 seat-change, F5 net-margin concentration, F6 family-seat reversal, and F8 family-vs-major divergence factors, then tests the equal-weight ensemble against a frozen CTA baseline with weekly signals, next-open execution, IC, and after-cost long-short returns. Use when an agent needs to build or audit futures seat factors, compare seat signals with CTA, check publication lag sensitivity, or reproduce the Q4 seat-signal study.",
+      "health": "warning",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-q4-seat-alpha",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "openclaw",
+        "cursor"
+      ],
+      "project_type": "skill",
+      "requires": [
+        "skill-pandadata-api",
+        "skill-q2-roll-cta"
+      ],
+      "stage": "evaluation",
+      "status": "draft",
+      "subcategory": "02.factor-evaluation",
+      "summary_en": "Evaluates four futures position factors and an equal-weight blend for out-of-sample performance, look-ahead bias and overfitting.",
+      "summary_zh": "研究四种期货席位持仓因子及其等权组合，检验样本外表现、前视偏差和过拟合风险。",
+      "tags": [
+        "futures",
+        "seat-position",
+        "factor",
+        "alpha",
+        "pandadata"
+      ],
+      "url": "https://github.com/quantskills/skill-q4-seat-alpha",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "evaluation",
+        "workflow_stages": [
+          "factor-generation",
+          "backtesting",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "05",
+        "subcategory": "05.portfolio-construction"
+      },
+      "catalog_status": "approved",
+      "category": "05",
+      "commit_sha": "8f30ae3e1a0339eef00798c65cd4975e98fc7310",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "CTA portfolio risk-budget BUILD: on a frozen commodity CTA return matrix, compares equal weight, volatility targeting, and equal-risk-contribution (ERC) allocations with monthly rebalancing, 60-day covariance, leverage and margin caps, and after-cost metrics. Use when an agent needs to test whether risk budgeting improves after-cost CTA performance, audit leverage and margin usage, compare ERC with equal weight, or reproduce the Q6 risk-budget study.",
+      "health": "warning",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-q6-risk-budget",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "openclaw",
+        "cursor"
+      ],
+      "project_type": "skill",
+      "requires": [
+        "skill-q2-roll-cta"
+      ],
+      "stage": "portfolio-construction",
+      "status": "draft",
+      "subcategory": "05.portfolio-construction",
+      "summary_en": "Compares equal weights, volatility targets and equal risk contributions under leverage, margin and turnover constraints.",
+      "summary_zh": "基于同一组 CTA 收益序列，在杠杆、保证金和换手成本约束下比较三种风险预算方案。",
+      "tags": [
+        "futures",
+        "cta",
+        "risk-budget",
+        "portfolio",
+        "pandadata"
+      ],
+      "url": "https://github.com/quantskills/skill-q6-risk-budget",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "portfolio-construction",
+        "workflow_stages": [
+          "portfolio-construction",
+          "backtesting",
+          "risk"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "05",
         "subcategory": "05.strategy-signal"
       },
       "catalog_status": "approved",
@@ -10856,6 +12190,60 @@
     },
     {
       "catalog": {
+        "category": "04",
+        "subcategory": "04.corporate-event"
+      },
+      "catalog_status": "approved",
+      "category": "04",
+      "commit_sha": "172021d525e259bb84120d88153d7741f196b0a6",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "A-share related-party transaction audit using Pandadata get_stock_rela_party_trans, with amount/control risk grading and production parquet output.",
+      "health": "warning",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-related-party-transaction-audit",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [
+        "skill-pandadata-api"
+      ],
+      "stage": "risk",
+      "status": "active",
+      "subcategory": "04.corporate-event",
+      "summary_en": "Audits A-share related-party disclosures, normalizes transaction amounts and summarizes counterparties and relationships.",
+      "summary_zh": "核查 A 股关联交易公告，统一金额口径并汇总交易对手和关联关系。",
+      "tags": [
+        "a-share",
+        "related-party",
+        "corporate-action",
+        "pandadata"
+      ],
+      "url": "https://github.com/quantskills/skill-related-party-transaction-audit",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "risk",
+        "workflow_stages": [
+          "data-ingestion",
+          "risk",
+          "reporting"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
         "category": "06",
         "subcategory": "06.strategy-replication"
       },
@@ -10966,6 +12354,57 @@
         "recommendation_rank": null,
         "recommendation_group": null
       }
+    },
+    {
+      "catalog": {
+        "category": "02",
+        "subcategory": "02.factor-selection"
+      },
+      "catalog_status": "approved",
+      "category": "02",
+      "commit_sha": "e4409b5e2d7d5e65cd7152c70861ff04c25ee2fb",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Remove redundant factors by comparing train-only factor return or evaluation curves and retaining real representatives. Use when an agent needs to reduce a factor pool using similarity between historical factor curves. Do not use this skill for raw-data quality filtering, predictive-model fitting, or OOS-driven threshold selection.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-return-curve-similarity",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "factor-screening",
+      "status": "active",
+      "subcategory": "02.factor-selection",
+      "summary_en": "Train-only return-curve similarity selection for factor redundancy reduction.",
+      "summary_zh": "仅使用训练期收益曲线相似度去除冗余因子的筛选技能。",
+      "tags": [
+        "factor-selection",
+        "return-curve",
+        "similarity",
+        "redundancy"
+      ],
+      "url": "https://github.com/quantskills/skill-return-curve-similarity",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "factor-screening",
+        "workflow_stages": [
+          "factor-screening",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
     },
     {
       "catalog": {
@@ -11242,6 +12681,52 @@
         "recommendation_rank": null,
         "recommendation_group": null
       }
+    },
+    {
+      "catalog": {
+        "category": "05",
+        "subcategory": "05.strategy-signal"
+      },
+      "catalog_status": "approved",
+      "category": "05",
+      "commit_sha": "10054f561cacbe10ff0fba7479e103552c7aceed",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Use when scanning, replaying, or validating the sector-group pocket-pivot research workflow in this repository.",
+      "health": "warning",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-sector-group-pocket-pivot",
+      "platforms": [
+        "codex",
+        "claude-code",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "backtesting",
+      "status": "active",
+      "subcategory": "05.strategy-signal",
+      "summary_en": "Scans and replays pocket pivot signals within sector groups and checks their price and volume conditions.",
+      "summary_zh": "扫描并回放板块内个股的口袋支点信号，核验量价条件和研究结果。",
+      "tags": [],
+      "url": "https://github.com/quantskills/skill-sector-group-pocket-pivot",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "backtesting",
+        "workflow_stages": [
+          "feature-engineering",
+          "backtesting",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
     },
     {
       "catalog": {
@@ -11634,6 +13119,57 @@
         "recommendation_rank": null,
         "recommendation_group": null
       }
+    },
+    {
+      "catalog": {
+        "category": "02",
+        "subcategory": "02.factor-selection"
+      },
+      "catalog_status": "approved",
+      "category": "02",
+      "commit_sha": "175685fab0a5602435eded20259b252845b82283",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Select representative factors with train-only spectral clustering on a factor-similarity graph. Use when an agent needs graph-based clusters that need not be linearly separable in the original factor embedding. Do not silently accept a non-finite or degenerate affinity matrix; fail with explicit diagnostics.",
+      "health": "healthy",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-spectral-clustering",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "factor-screening",
+      "status": "active",
+      "subcategory": "02.factor-selection",
+      "summary_en": "Train-only spectral clustering from a factor-similarity affinity graph.",
+      "summary_zh": "由训练期因子相似度构造 affinity graph 并执行谱聚类。",
+      "tags": [
+        "factor-selection",
+        "spectral-clustering",
+        "affinity-graph",
+        "representative-factor"
+      ],
+      "url": "https://github.com/quantskills/skill-spectral-clustering",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "factor-screening",
+        "workflow_stages": [
+          "factor-screening",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
     },
     {
       "catalog": {
@@ -12134,6 +13670,59 @@
         "recommendation_rank": null,
         "recommendation_group": null
       }
+    },
+    {
+      "catalog": {
+        "category": "07",
+        "subcategory": "07.workflow-audit"
+      },
+      "catalog_status": "approved",
+      "category": "07",
+      "commit_sha": "64c0b491342843ae49335bc11f4737bbe585ce06",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "策略打分 agent（策略体检报告）。当用户给出一个交易策略的回测指标（年化收益/回撤/夏普/胜率/t值/p值/样本量等），或要求\"评估策略好坏/给策略打分/策略体检\"时触发。用六维评分卡输出 0-100 综合分 + A/B/C/D 评级 + 六维得分 + 可解释诊断。核心脚本 strategy_score.py（纯函数零依赖）。",
+      "health": "warning",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2026-12-23",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-strategy-scoring",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "evaluation",
+      "status": "active",
+      "subcategory": "07.workflow-audit",
+      "summary_en": "Reviews strategy backtests across return quality, risk, stability, significance, robustness and capacity costs.",
+      "summary_zh": "从收益质量、风险、稳定性、显著性、稳健性和容量成本六个维度评估策略回测结果。",
+      "tags": [
+        "quant",
+        "strategy",
+        "scoring",
+        "backtest",
+        "risk"
+      ],
+      "url": "https://github.com/quantskills/skill-strategy-scoring",
+      "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "evaluation",
+        "workflow_stages": [
+          "evaluation",
+          "risk",
+          "reporting"
+        ]
+      },
+      "evaluation": null
     },
     {
       "catalog": {
@@ -13214,7 +14803,7 @@
   "compatibility_edges": [],
   "evaluations": {
     "mode": "shadow",
-    "snapshot_digest": "93c390bd82c777f802983f61c05c5413b935e772572678736be60e68b60392d6",
+    "snapshot_digest": "c0c95dacfcccd3c3e55d456c634824e6e74be5567376f61860412ba4be8ad436",
     "score_record_count": 217,
     "recommended_record_count": 28,
     "recommendation_policy": "shadow-category-quartile.v1"
