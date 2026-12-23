@@ -14803,7 +14803,7 @@
   "compatibility_edges": [],
   "evaluations": {
     "mode": "shadow",
-    "snapshot_digest": "f3a9c9397afd0f4e93fa26177d9f5f0d83491e79a5a1356463913a75b0f07a44",
+    "snapshot_digest": "c0c95dacfcccd3c3e55d456c634824e6e74be5567376f61860412ba4be8ad436",
     "score_record_count": 217,
     "recommended_record_count": 28,
     "recommendation_policy": "shadow-category-quartile.v1"
