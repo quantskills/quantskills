@@ -25,12 +25,12 @@ Quantitative experience should be described, reproduced, and discussed openly: c
 A periodic snapshot of the community's public assets; browse the same snapshot in the [GitHub Pages catalog](https://quantskills.github.io/quantskills/).
 
 <!-- CATALOG:START -->
-<!-- catalog-snapshot: sha256:9f64aaf9166708e2faeb2cdd2d9be5f37b6b7b6e42da12e32967686c0070e84d -->
+<!-- catalog-snapshot: sha256:e7f7d6a1171f220d3036925268c46b278f132cf72a3474175ef12b441e34cf58 -->
 <table align="center"><tr>
 <td align="center"><strong>306</strong><br><sub>Assets</sub></td>
 <td align="center"><strong>10</strong><br><sub>Categories</sub></td>
 <td align="center"><strong>1</strong><br><sub>Published endpoints</sub></td>
-<td align="center"><strong>2026-12-23</strong><br><sub>Snapshot updated</sub></td>
+<td align="center"><strong>2026-12-24</strong><br><sub>Snapshot updated</sub></td>
 </tr></table>
 
 ## Category summary
