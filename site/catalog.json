@@ -1,5 +1,5 @@
 {
-  "snapshot_id": "sha256:9f64aaf9166708e2faeb2cdd2d9be5f37b6b7b6e42da12e32967686c0070e84d",
+  "snapshot_id": "sha256:e7f7d6a1171f220d3036925268c46b278f132cf72a3474175ef12b441e34cf58",
   "taxonomy": {
     "categories": {
       "10": {
@@ -4914,7 +4914,7 @@
       },
       "catalog_status": "approved",
       "category": "06",
-      "commit_sha": "9ddd4f08a560b13fd3f4af2c066e4b255bbee653",
+      "commit_sha": "5b7b3ca4fc5d0fa29db66d8dedcd7ef6f4280c30",
       "declaration_file": "SKILL.md",
       "declaration_status": "legacy",
       "default_branch": "main",
@@ -4922,7 +4922,7 @@
       "health": "frozen-declaration-only",
       "interface": null,
       "interface_status": "pending-maintainer",
-      "last_validated": "2026-12-23",
+      "last_validated": "2026-12-24",
       "license": "GPL-3.0-only",
       "maintainer_type": "community",
       "name": "skill-dl-tcn-shortterm",
@@ -17428,7 +17428,7 @@
   "compatibility_edges": [],
   "evaluations": {
     "mode": "shadow",
-    "snapshot_digest": "f4eb798171b8a5b55154e33a2f29a8462f1051a1ce717d2fede4840087442b77",
+    "snapshot_digest": "8bca9284b652912a1eda8e43be74dbf9b8b6a211f3913fc0c3bfc3241bb2eda3",
     "score_record_count": 217,
     "recommended_record_count": 28,
     "recommendation_policy": "shadow-category-quartile.v1"
