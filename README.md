@@ -25,17 +25,17 @@ QuantSkills 是由 [PandaAI](https://www.pandaaiquant.com/) 发起的开放量�
 以下是社区公开资产的定期快照；同一快照的交互式目录见 [GitHub Pages 目录](https://quantskills.github.io/quantskills/)。
 
 <!-- CATALOG:START -->
-<!-- catalog-snapshot: sha256:e7f7d6a1171f220d3036925268c46b278f132cf72a3474175ef12b441e34cf58 -->
+<!-- catalog-snapshot: sha256:5a2ee3964b512d8ba2ace3de4ddaf2d1a5ec298d8ef1d0aecf0235c6f7914ee8 -->
 <table align="center"><tr>
-<td align="center"><strong>306</strong><br><sub>资产</sub></td>
+<td align="center"><strong>309</strong><br><sub>资产</sub></td>
 <td align="center"><strong>10</strong><br><sub>分类</sub></td>
 <td align="center"><strong>1</strong><br><sub>已发布端点</sub></td>
-<td align="center"><strong>2026-12-25</strong><br><sub>快照更新</sub></td>
+<td align="center"><strong>2026-12-26</strong><br><sub>快照更新</sub></td>
 </tr></table>
 
 ## 分类总览
 - [01 数据接口与数据仓库](#cat-01) — 9 项资产（数据源与连接器 / 仓库与缓存 / 标准化与主数据 / 行情数据治理 / PIT 与数据质量）
-- [02 因子研发工具箱](#cat-02) — 68 项资产（因子创意 / 因子生成 / 正交与合成 / 因子筛选 / 因子评价 / 因子池与在线化）
+- [02 因子研发工具箱](#cat-02) — 71 项资产（因子创意 / 因子生成 / 正交与合成 / 因子筛选 / 因子评价 / 因子池与在线化）
 - [03 市场与标的分析](#cat-03) — 59 项资产（A 股 / 港股与美股 / ETF、基金与指数 / 期货与商品 / 期权与可转债 / 宏观与跨资产）
 - [04 风险监控与预警](#cat-04) — 31 项资产（市场状态 / 资金与拥挤 / 流动性风险 / 公司事件 / 监管合规 / 组合压力测试 / 自动预警）
 - [05 策略回测与交易工具](#cat-05) — 38 项资产（策略与信号 / 组合构建 / 回测引擎 / 绩效归因 / 交易成本 / 微观结构 / 仓位与订单 / 模拟与实盘执行）
@@ -94,7 +94,7 @@ QuantSkills 是由 [PandaAI](https://www.pandaaiquant.com/) 发起的开放量�
 
 <a id="cat-02"></a>
 <details>
-<summary><strong>02 因子研发工具箱</strong> — 68 项资产，含截图 9</summary>
+<summary><strong>02 因子研发工具箱</strong> — 71 项资产，含截图 9</summary>
 
 ### 因子创意（2）
 
@@ -148,13 +148,14 @@ QuantSkills 是由 [PandaAI](https://www.pandaaiquant.com/) 发起的开放量�
 | [skill-factor-rl-weighting](https://github.com/quantskills/skill-factor-rl-weighting) | 用可复现 PPO 强化学习动态优化多因子非负合成权重，并与等权、ICIR 及质量加权基线做样本外与成本对照。 | modeling | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-ml-factor-ensemble](https://github.com/quantskills/skill-ml-factor-ensemble) | 用防泄漏滚动验证将机器学习模型集成为因子元信号。 | modeling | — | — | 待维护者审核 / 无公开端点 |  |
 
-### 因子筛选（18）
+### 因子筛选（21）
 
 | 项目 | 双语摘要 | 主阶段 | 输入 | 输出 | 接口状态 | 截图 |
 |---|---|---|---|---|---|---|
 | [skill-affinity-propagation-factor-clustering](https://github.com/quantskills/skill-affinity-propagation-factor-clustering) | 使用训练期因子相似度矩阵执行 Affinity Propagation 直接选择 exemplar 因子。 | factor-screening | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-birch-factor-clustering](https://github.com/quantskills/skill-birch-factor-clustering) | 使用训练期因子曲线 embedding 执行 Birch 子簇聚类并用 Ward 合并到候选规模。 | factor-screening | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-consensus-factor-clustering](https://github.com/quantskills/skill-consensus-factor-clustering) | 聚合多种训练期聚类结果生成共识矩阵并重新聚类，选择稳定的真实代表因子。 | factor-screening | — | — | 待维护者审核 / 无公开端点 |  |
+| [skill-dtw-factor-clustering](https://github.com/quantskills/skill-dtw-factor-clustering) | 使用训练期方向统一曲线执行 DTW 距离聚类并选择真实代表因子。 | factor-screening | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-factor-coverage-filter](https://github.com/quantskills/skill-factor-coverage-filter) | 在因子研究前检查数据覆盖率、有限值、日期覆盖和横截面完整性的因子筛选技能。 | data-quality | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-factor-grouped-wrapper](https://github.com/quantskills/skill-factor-grouped-wrapper) | 按分组封装因子处理流程和工作流图。 | factor-screening | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-factor-ranking-sage](https://github.com/quantskills/skill-factor-ranking-sage) | 在本地因子和标签数据上运行mRMR或Marginal-SAGE并输出Top-K排名。 | factor-screening | — | — | 待维护者审核 / 无公开端点 |  |
@@ -165,8 +166,10 @@ QuantSkills 是由 [PandaAI](https://www.pandaaiquant.com/) 发起的开放量�
 | [skill-hierarchical-complete-linkage](https://github.com/quantskills/skill-hierarchical-complete-linkage) | 使用训练期距离矩阵执行 Complete-linkage 凝聚性层次聚类。 | factor-screening | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-hierarchical-ward](https://github.com/quantskills/skill-hierarchical-ward) | 在训练期标准化因子曲线 embedding 上执行 Ward 层次聚类。 | factor-screening | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-kmeans-factor-clustering](https://github.com/quantskills/skill-kmeans-factor-clustering) | 使用训练期因子曲线 PCA embedding 执行标准 K-Means 聚类并选择真实代表因子。 | factor-screening | — | — | 待维护者审核 / 无公开端点 |  |
+| [skill-kshape-factor-clustering](https://github.com/quantskills/skill-kshape-factor-clustering) | 使用训练期方向统一 IC 与 layer-spread 曲线执行 K-Shape 形状聚类。 | factor-screening | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-large-pool-factor-clustering](https://github.com/quantskills/skill-large-pool-factor-clustering) | 适用于 732/733 等大规模候选池的训练期聚类去冗余技能。 | factor-screening | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-markov-factor-clustering](https://github.com/quantskills/skill-markov-factor-clustering) | 使用训练期因子相似度图执行 Markov 随机游走聚类并选择真实代表因子。 | factor-screening | — | — | 待维护者审核 / 无公开端点 |  |
+| [skill-pca-kmeans-selection](https://github.com/quantskills/skill-pca-kmeans-selection) | 使用训练期 PCA loading embedding 和 KMeans 选择真实原始代表因子的技能。 | factor-screening | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-residual-guided-factor-selection](https://github.com/quantskills/skill-residual-guided-factor-selection) | 使用残差 IC 和样本外评估筛选因子组合。 | factor-screening | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-return-curve-similarity](https://github.com/quantskills/skill-return-curve-similarity) | 仅使用训练期收益曲线相似度去除冗余因子的筛选技能。 | factor-screening | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-spectral-clustering](https://github.com/quantskills/skill-spectral-clustering) | 由训练期因子相似度构造 affinity graph 并执行谱聚类。 | factor-screening | — | — | 待维护者审核 / 无公开端点 |  |

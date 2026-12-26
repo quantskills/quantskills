@@ -25,17 +25,17 @@ Quantitative experience should be described, reproduced, and discussed openly: c
 A periodic snapshot of the community's public assets; browse the same snapshot in the [GitHub Pages catalog](https://quantskills.github.io/quantskills/).
 
 <!-- CATALOG:START -->
-<!-- catalog-snapshot: sha256:e7f7d6a1171f220d3036925268c46b278f132cf72a3474175ef12b441e34cf58 -->
+<!-- catalog-snapshot: sha256:5a2ee3964b512d8ba2ace3de4ddaf2d1a5ec298d8ef1d0aecf0235c6f7914ee8 -->
 <table align="center"><tr>
-<td align="center"><strong>306</strong><br><sub>Assets</sub></td>
+<td align="center"><strong>309</strong><br><sub>Assets</sub></td>
 <td align="center"><strong>10</strong><br><sub>Categories</sub></td>
 <td align="center"><strong>1</strong><br><sub>Published endpoints</sub></td>
-<td align="center"><strong>2026-12-25</strong><br><sub>Snapshot updated</sub></td>
+<td align="center"><strong>2026-12-26</strong><br><sub>Snapshot updated</sub></td>
 </tr></table>
 
 ## Category summary
 - [01 Data APIs & Warehouse](#cat-01) — 9 assets（Data Sources & Connectors / Warehouse & Cache / Normalization & Master Data / Market Data Governance / PIT & Data Quality）
-- [02 Factor R&D Toolbox](#cat-02) — 68 assets（Factor Ideation / Factor Generation / Orthogonalization & Blending / Factor Selection / Factor Evaluation / Factor Pool & Online Serving）
+- [02 Factor R&D Toolbox](#cat-02) — 71 assets（Factor Ideation / Factor Generation / Orthogonalization & Blending / Factor Selection / Factor Evaluation / Factor Pool & Online Serving）
 - [03 Market & Instrument Analysis](#cat-03) — 59 assets（A-Share Equities / HK & US Equities / ETFs, Funds & Indices / Futures & Commodities / Options & Convertible Bonds / Macro & Cross-Asset）
 - [04 Risk Monitoring & Alerts](#cat-04) — 31 assets（Market Regime / Flows & Crowding / Liquidity Risk / Corporate Events / Regulatory Compliance / Portfolio Stress Testing / Automated Alerts）
 - [05 Backtesting & Trading](#cat-05) — 38 assets（Strategies & Signals / Portfolio Construction / Backtesting Engine / Performance Attribution / Transaction Costs / Market Microstructure / Positions & Orders / Paper & Live Execution）
@@ -94,7 +94,7 @@ A periodic snapshot of the community's public assets; browse the same snapshot i
 
 <a id="cat-02"></a>
 <details>
-<summary><strong>02 Factor R&D Toolbox</strong> — 68 assets, 9 with screenshots</summary>
+<summary><strong>02 Factor R&D Toolbox</strong> — 71 assets, 9 with screenshots</summary>
 
 ### Factor Ideation（2）
 
@@ -148,13 +148,14 @@ A periodic snapshot of the community's public assets; browse the same snapshot i
 | [skill-factor-rl-weighting](https://github.com/quantskills/skill-factor-rl-weighting) | Trains and validates dynamic long-only multi-factor blend weights with PPO actor-critic against static equal and ICIR baselines. | modeling | — | — | pending maintainer review / no public endpoint |  |
 | [skill-ml-factor-ensemble](https://github.com/quantskills/skill-ml-factor-ensemble) | Ensembles machine-learning models into factor meta-signals with leakage-aware rolling validation. | modeling | — | — | pending maintainer review / no public endpoint |  |
 
-### Factor Selection（18）
+### Factor Selection（21）
 
 | Project | Bilingual summary | Primary stage | Inputs | Outputs | Interface status | Screenshot |
 |---|---|---|---|---|---|---|
 | [skill-affinity-propagation-factor-clustering](https://github.com/quantskills/skill-affinity-propagation-factor-clustering) | Train-only Affinity Propagation for direct exemplar factor selection. | factor-screening | — | — | pending maintainer review / no public endpoint |  |
 | [skill-birch-factor-clustering](https://github.com/quantskills/skill-birch-factor-clustering) | Train-only Birch subclustering followed by Ward merging for representative factor selection. | factor-screening | — | — | pending maintainer review / no public endpoint |  |
 | [skill-consensus-factor-clustering](https://github.com/quantskills/skill-consensus-factor-clustering) | Train-only consensus clustering across multiple methods for stable representative factor selection. | factor-screening | — | — | pending maintainer review / no public endpoint |  |
+| [skill-dtw-factor-clustering](https://github.com/quantskills/skill-dtw-factor-clustering) | Train-only Dynamic Time Warping distance clustering on oriented factor curves. | factor-screening | — | — | pending maintainer review / no public endpoint |  |
 | [skill-factor-coverage-filter](https://github.com/quantskills/skill-factor-coverage-filter) | Factor coverage and data-integrity screening before downstream factor research. | data-quality | — | — | pending maintainer review / no public endpoint |  |
 | [skill-factor-grouped-wrapper](https://github.com/quantskills/skill-factor-grouped-wrapper) | Wraps grouped factor-processing workflows and their pipeline diagrams. | factor-screening | — | — | pending maintainer review / no public endpoint |  |
 | [skill-factor-ranking-sage](https://github.com/quantskills/skill-factor-ranking-sage) | Runs mRMR or Marginal-SAGE on local factor and label data to produce Top-K rankings. | factor-screening | — | — | pending maintainer review / no public endpoint |  |
@@ -165,8 +166,10 @@ A periodic snapshot of the community's public assets; browse the same snapshot i
 | [skill-hierarchical-complete-linkage](https://github.com/quantskills/skill-hierarchical-complete-linkage) | Train-only complete-linkage agglomerative clustering for representative factor selection. | factor-screening | — | — | pending maintainer review / no public endpoint |  |
 | [skill-hierarchical-ward](https://github.com/quantskills/skill-hierarchical-ward) | Train-only Ward hierarchical clustering on standardized factor curve embeddings. | factor-screening | — | — | pending maintainer review / no public endpoint |  |
 | [skill-kmeans-factor-clustering](https://github.com/quantskills/skill-kmeans-factor-clustering) | Train-only standard K-Means clustering for representative factor selection. | factor-screening | — | — | pending maintainer review / no public endpoint |  |
+| [skill-kshape-factor-clustering](https://github.com/quantskills/skill-kshape-factor-clustering) | Train-only K-Shape shape clustering on oriented factor curves. | factor-screening | — | — | pending maintainer review / no public endpoint |  |
 | [skill-large-pool-factor-clustering](https://github.com/quantskills/skill-large-pool-factor-clustering) | Train-only clustering and representative selection for large factor pools. | factor-screening | — | — | pending maintainer review / no public endpoint |  |
 | [skill-markov-factor-clustering](https://github.com/quantskills/skill-markov-factor-clustering) | Train-only Markov Clustering on a factor similarity graph. | factor-screening | — | — | pending maintainer review / no public endpoint |  |
+| [skill-pca-kmeans-selection](https://github.com/quantskills/skill-pca-kmeans-selection) | Train-only PCA loading embedding and KMeans selection of original factor representatives. | factor-screening | — | — | pending maintainer review / no public endpoint |  |
 | [skill-residual-guided-factor-selection](https://github.com/quantskills/skill-residual-guided-factor-selection) | Selects factor combinations using residual IC and out-of-sample evaluation. | factor-screening | — | — | pending maintainer review / no public endpoint |  |
 | [skill-return-curve-similarity](https://github.com/quantskills/skill-return-curve-similarity) | Train-only return-curve similarity selection for factor redundancy reduction. | factor-screening | — | — | pending maintainer review / no public endpoint |  |
 | [skill-spectral-clustering](https://github.com/quantskills/skill-spectral-clustering) | Train-only spectral clustering from a factor-similarity affinity graph. | factor-screening | — | — | pending maintainer review / no public endpoint |  |
