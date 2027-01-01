@@ -25,21 +25,21 @@ QuantSkills 是由 [PandaAI](https://www.pandaaiquant.com/) 发起的开放量�
 以下是社区公开资产的定期快照；同一快照的交互式目录见 [GitHub Pages 目录](https://quantskills.github.io/quantskills/)。
 
 <!-- CATALOG:START -->
-<!-- catalog-snapshot: sha256:eb64f458407d5c76630cca73f93db2d06ac5bef6cc427ba5fdbcae11d72b616f -->
+<!-- catalog-snapshot: sha256:8a4341f3f30396ebb0c016c4991459ec44ca546f295ad6dc9fda0f4e35304fad -->
 <table align="center"><tr>
-<td align="center"><strong>309</strong><br><sub>资产</sub></td>
+<td align="center"><strong>315</strong><br><sub>资产</sub></td>
 <td align="center"><strong>10</strong><br><sub>分类</sub></td>
 <td align="center"><strong>1</strong><br><sub>已发布端点</sub></td>
-<td align="center"><strong>2026-12-31</strong><br><sub>快照更新</sub></td>
+<td align="center"><strong>2027-01-01</strong><br><sub>快照更新</sub></td>
 </tr></table>
 
 ## 分类总览
 - [01 数据接口与数据仓库](#cat-01) — 9 项资产（数据源与连接器 / 仓库与缓存 / 标准化与主数据 / 行情数据治理 / PIT 与数据质量）
-- [02 因子研发工具箱](#cat-02) — 71 项资产（因子创意 / 因子生成 / 正交与合成 / 因子筛选 / 因子评价 / 因子池与在线化）
-- [03 市场与标的分析](#cat-03) — 59 项资产（A 股 / 港股与美股 / ETF、基金与指数 / 期货与商品 / 期权与可转债 / 宏观与跨资产）
-- [04 风险监控与预警](#cat-04) — 31 项资产（市场状态 / 资金与拥挤 / 流动性风险 / 公司事件 / 监管合规 / 组合压力测试 / 自动预警）
-- [05 策略回测与交易工具](#cat-05) — 38 项资产（策略与信号 / 组合构建 / 回测引擎 / 绩效归因 / 交易成本 / 微观结构 / 仓位与订单 / 模拟与实盘执行）
-- [06 投研模型与研究复现](#cat-06) — 37 项资产（论文复现 / 策略复现 / 统计与机器学习模型 / 投资者研究模型 / 实验登记与可重复研究）
+- [02 因子研发工具箱](#cat-02) — 72 项资产（因子创意 / 因子生成 / 正交与合成 / 因子筛选 / 因子评价 / 因子池与在线化）
+- [03 市场与标的分析](#cat-03) — 60 项资产（A 股 / 港股与美股 / ETF、基金与指数 / 期货与商品 / 期权与可转债 / 宏观与跨资产）
+- [04 风险监控与预警](#cat-04) — 32 项资产（市场状态 / 资金与拥挤 / 流动性风险 / 公司事件 / 监管合规 / 组合压力测试 / 自动预警）
+- [05 策略回测与交易工具](#cat-05) — 39 项资产（策略与信号 / 组合构建 / 回测引擎 / 绩效归因 / 交易成本 / 微观结构 / 仓位与订单 / 模拟与实盘执行）
+- [06 投研模型与研究复现](#cat-06) — 39 项资产（论文复现 / 策略复现 / 统计与机器学习模型 / 投资者研究模型 / 实验登记与可重复研究）
 - [07 研究验证与质量工具](#cat-07) — 23 项资产（前视与数据泄漏 / 幸存者偏差 / Walk-forward 与 OOS / 信号稳定性 / 预测校准 / 数值与模型审计 / 工作流审计）
 - [08 资讯搜索与知识分析](#cat-08) — 13 项资产（新闻与公告 / 机构研究 / 事件日历 / 每日复盘 / 文档提取与知识整理）
 - [09 量化智能体与自动化](#cat-09) — 22 项资产（研究 Agent / 监控与风险 Agent / 交易执行 Agent / 工作流编排 Agent / 开发与审查 Agent）
@@ -94,7 +94,7 @@ QuantSkills 是由 [PandaAI](https://www.pandaaiquant.com/) 发起的开放量�
 
 <a id="cat-02"></a>
 <details>
-<summary><strong>02 因子研发工具箱</strong> — 71 项资产，含截图 9</summary>
+<summary><strong>02 因子研发工具箱</strong> — 72 项资产，含截图 9</summary>
 
 ### 因子创意（2）
 
@@ -148,7 +148,7 @@ QuantSkills 是由 [PandaAI](https://www.pandaaiquant.com/) 发起的开放量�
 | [skill-factor-rl-weighting](https://github.com/quantskills/skill-factor-rl-weighting) | 用可复现 PPO 强化学习动态优化多因子非负合成权重，并与等权、ICIR 及质量加权基线做样本外与成本对照。 | modeling | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-ml-factor-ensemble](https://github.com/quantskills/skill-ml-factor-ensemble) | 用防泄漏滚动验证将机器学习模型集成为因子元信号。 | modeling | — | — | 待维护者审核 / 无公开端点 |  |
 
-### 因子筛选（21）
+### 因子筛选（22）
 
 | 项目 | 双语摘要 | 主阶段 | 输入 | 输出 | 接口状态 | 截图 |
 |---|---|---|---|---|---|---|
@@ -168,6 +168,7 @@ QuantSkills 是由 [PandaAI](https://www.pandaaiquant.com/) 发起的开放量�
 | [skill-kmeans-factor-clustering](https://github.com/quantskills/skill-kmeans-factor-clustering) | 使用训练期因子曲线 PCA embedding 执行标准 K-Means 聚类并选择真实代表因子。 | factor-screening | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-kshape-factor-clustering](https://github.com/quantskills/skill-kshape-factor-clustering) | 使用训练期方向统一 IC 与 layer-spread 曲线执行 K-Shape 形状聚类。 | factor-screening | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-large-pool-factor-clustering](https://github.com/quantskills/skill-large-pool-factor-clustering) | 适用于 732/733 等大规模候选池的训练期聚类去冗余技能。 | factor-screening | — | — | 待维护者审核 / 无公开端点 |  |
+| [skill-leiden-factor-community](https://github.com/quantskills/skill-leiden-factor-community) | 使用训练期因子相似度图执行 Leiden 图社区发现并选择真实代表因子。 | factor-screening | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-markov-factor-clustering](https://github.com/quantskills/skill-markov-factor-clustering) | 使用训练期因子相似度图执行 Markov 随机游走聚类并选择真实代表因子。 | factor-screening | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-pca-kmeans-selection](https://github.com/quantskills/skill-pca-kmeans-selection) | 使用训练期 PCA loading embedding 和 KMeans 选择真实原始代表因子的技能。 | factor-screening | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-residual-guided-factor-selection](https://github.com/quantskills/skill-residual-guided-factor-selection) | 使用残差 IC 和样本外评估筛选因子组合。 | factor-screening | — | — | 待维护者审核 / 无公开端点 |  |
@@ -201,9 +202,9 @@ QuantSkills 是由 [PandaAI](https://www.pandaaiquant.com/) 发起的开放量�
 
 <a id="cat-03"></a>
 <details>
-<summary><strong>03 市场与标的分析</strong> — 59 项资产，含截图 4</summary>
+<summary><strong>03 市场与标的分析</strong> — 60 项资产，含截图 4</summary>
 
-### A 股（18）
+### A 股（19）
 
 | 项目 | 双语摘要 | 主阶段 | 输入 | 输出 | 接口状态 | 截图 |
 |---|---|---|---|---|---|---|
@@ -220,6 +221,7 @@ QuantSkills 是由 [PandaAI](https://www.pandaaiquant.com/) 发起的开放量�
 | [skill-equity-placard-watchlist](https://github.com/quantskills/skill-equity-placard-watchlist) | 从十大股东快照重建 A 股举牌事件：5%–30% 披露梯度上穿或跌破、意图倾向、锁定期与逼近举牌线观察名单，剔除通道账户与股本稀释假信号。 | reporting | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-graham-netnet-screener](https://github.com/quantskills/skill-graham-netnet-screener) | 当需要开发、计算、验证 Graham 净净营运资本(NCAV) 因子时，使用此 skill。适用于 A 股全市场深度价值筛选，排除银行/房地产/非银金融，计算 NCAV 折价因子并生成 buy/sell/hold 信号。 | reporting | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-holder-structure-scan](https://github.com/quantskills/skill-holder-structure-scan) | 跟踪A股股东户数、前十大持股和自由流通股以评估筹码集中度。 | monitoring | — | — | 待维护者审核 / 无公开端点 |  |
+| [skill-ipo-inquiry-risk](https://github.com/quantskills/skill-ipo-inquiry-risk) | 查沪深新股首日询价风险与次新股均线、U 形、机构买榜和热门方向，核对同票择时和账户回撤。 | evaluation | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-post-market-screener](https://github.com/quantskills/skill-post-market-screener) | 收盘后结合技术形态和资金流筛选 A 股股票并生成报告。 | factor-screening | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-soros-reflexivity-detector](https://github.com/quantskills/skill-soros-reflexivity-detector) | 用快环与慢环双环模型识别 A 股自我强化的反身性行情，输出八阶段判定、燃料与裂缝以及仓位纪律参考，不预测顶底。 | reporting | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-stock-score](https://github.com/quantskills/skill-stock-score) | skill stock score | reporting | — | — | 待维护者审核 / 无公开端点 |  |
@@ -296,7 +298,7 @@ QuantSkills 是由 [PandaAI](https://www.pandaaiquant.com/) 发起的开放量�
 
 <a id="cat-04"></a>
 <details>
-<summary><strong>04 风险监控与预警</strong> — 31 项资产，含截图 1</summary>
+<summary><strong>04 风险监控与预警</strong> — 32 项资产，含截图 1</summary>
 
 ### 市场状态（3）
 
@@ -318,11 +320,12 @@ QuantSkills 是由 [PandaAI](https://www.pandaaiquant.com/) 发起的开放量�
 | [skill-smart-money-profiler](https://github.com/quantskills/skill-smart-money-profiler) | 分析龙虎榜席位、北向行为与资金共识或分歧。 | monitoring | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-student-index](https://github.com/quantskills/skill-student-index) | 基于擦鞋童理论分析股吧与社交平台学生群体投资讨论，计算 A 股散户反向情绪指数并生成可视化看板。 | monitoring | — | — | 待维护者审核 / 无公开端点 |  |
 
-### 流动性风险（2）
+### 流动性风险（3）
 
 | 项目 | 双语摘要 | 主阶段 | 输入 | 输出 | 接口状态 | 截图 |
 |---|---|---|---|---|---|---|
 | [skill-futures-capacity-boundary](https://github.com/quantskills/skill-futures-capacity-boundary) | 按资金规模检验期货策略的参与率、冲击成本、换月压力和保证金余量，估计策略容量区间。 | risk | — | — | 待维护者审核 / 无公开端点 |  |
+| [skill-microcap-stampede](https://github.com/quantskills/skill-microcap-stampede) | 收盘后给出小微盘踩踏风险灯、目标仓位和恢复条件，按次日开盘核算真实 ETF 历史切换中的减损、换手与误报成本。 | risk | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-portfolio-liquidity-stress-test](https://github.com/quantskills/skill-portfolio-liquidity-stress-test) | 在成交量压力下估算组合清算天数、期限内变现、赎回缺口和冲击成本。 | risk | — | — | 待维护者审核 / 无公开端点 |  |
 
 ### 公司事件（6）
@@ -368,12 +371,13 @@ QuantSkills 是由 [PandaAI](https://www.pandaaiquant.com/) 发起的开放量�
 
 <a id="cat-05"></a>
 <details>
-<summary><strong>05 策略回测与交易工具</strong> — 38 项资产，含截图 2</summary>
+<summary><strong>05 策略回测与交易工具</strong> — 39 项资产，含截图 2</summary>
 
-### 策略与信号（7）
+### 策略与信号（8）
 
 | 项目 | 双语摘要 | 主阶段 | 输入 | 输出 | 接口状态 | 截图 |
 |---|---|---|---|---|---|---|
+| [skill-fund-quarterly-tracker](https://github.com/quantskills/skill-fund-quarterly-tracker) | 按公募季报实际披露日追踪绩优新进与拥挤减仓，按首个开盘核验三个持有窗口的扣费超额、回撤和错失上涨。 | monitoring | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-global-macro-trend-strategy](https://github.com/quantskills/skill-global-macro-trend-strategy) | 将海外信号和公开日线价格转为可回测的研究策略、仓位和风控规则。 | backtesting | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-lsy-q27-causal-trend-denoising-cta](https://github.com/quantskills/skill-lsy-q27-causal-trend-denoising-cta) | 在沪金 AU 5 分钟 CTA 策略上检验因果趋势去噪能否减少假突破，综合评估滞后、换手与扣费后跨期表现。 | backtesting | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-ma-crossover-signal](https://github.com/quantskills/skill-ma-crossover-signal) | 计算均线交叉交易信号并提供回测评估。 | factor-generation | — | — | 待维护者审核 / 无公开端点 |  |
@@ -452,7 +456,7 @@ QuantSkills 是由 [PandaAI](https://www.pandaaiquant.com/) 发起的开放量�
 
 <a id="cat-06"></a>
 <details>
-<summary><strong>06 投研模型与研究复现</strong> — 37 项资产，含截图 6</summary>
+<summary><strong>06 投研模型与研究复现</strong> — 39 项资产，含截图 6</summary>
 
 ### 论文复现（1）
 
@@ -466,7 +470,7 @@ QuantSkills 是由 [PandaAI](https://www.pandaaiquant.com/) 发起的开放量�
 |---|---|---|---|---|---|---|
 | [skill-report-replication](https://github.com/quantskills/skill-report-replication) | 指导将研究报告转化为可复现的分析流程。 | modeling | — | — | 待维护者审核 / 无公开端点 | <a href="https://raw.githubusercontent.com/quantskills/quantskills/main/assets/skill-report-replication.png"><img src="assets/skill-report-replication.png" width="260"></a> |
 
-### 统计与机器学习模型（17）
+### 统计与机器学习模型（19）
 
 | 项目 | 双语摘要 | 主阶段 | 输入 | 输出 | 接口状态 | 截图 |
 |---|---|---|---|---|---|---|
@@ -482,9 +486,11 @@ QuantSkills 是由 [PandaAI](https://www.pandaaiquant.com/) 发起的开放量�
 | [skill-model-hpo-evidence-driven](https://github.com/quantskills/skill-model-hpo-evidence-driven) | 以固定验证流程和试验级证据优化量化多因子模型超参数。 | modeling | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-model-label-blo](https://github.com/quantskills/skill-model-label-blo) | 用多期限收益标签训练 BLO-V2 模型，按时间顺序验证并导出股票横截面预测信号。 | modeling | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-model-stockmamba](https://github.com/quantskills/skill-model-stockmamba) | 使用 StockMamba 风格状态空间与注意力模型，将多因子序列合成为股票横截面预测信号。 | modeling | — | — | 待维护者审核 / 无公开端点 |  |
+| [skill-nam-factor-model](https://github.com/quantskills/skill-nam-factor-model) | 训练神经加性模型，逐因子解释验证期和样本外的股票预测。 | modeling | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-pair-correlation](https://github.com/quantskills/skill-pair-correlation) | 计算和解释资产对的相关性、滚动关系及其研究用途。 | evaluation | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-simons-pairs-trading](https://github.com/quantskills/skill-simons-pairs-trading) | 研究 A 股配对交易的协整、价差和执行约束。 | modeling | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-statistical-arbitrage-time-series](https://github.com/quantskills/skill-statistical-arbitrage-time-series) | 构建统计套利时间序列研究并生成可追溯报告。 | modeling | — | — | 待维护者审核 / 无公开端点 |  |
+| [skill-tcn-factor-model](https://github.com/quantskills/skill-tcn-factor-model) | 按股票因果组窗，用扩张卷积预测截面得分并验证历史信息增益。 | modeling | — | — | 待维护者审核 / 无公开端点 |  |
 | [skill-time-series-analysis](https://github.com/quantskills/skill-time-series-analysis) | 对金融时间序列进行诊断并生成分析报告。 | modeling | — | — | 待维护者审核 / 无公开端点 | <a href="https://raw.githubusercontent.com/quantskills/quantskills/main/assets/skill-time-series-analysis.png"><img src="assets/skill-time-series-analysis.png" width="260"></a> |
 | [skill-timeseries-stat-arb](https://github.com/quantskills/skill-timeseries-stat-arb) | 结合 ARCH/GARCH 波动率预测与协整配对交易回测的时间序列统计套利研究技能集，含 PandaData 验证脚本。 | modeling | — | — | 待维护者审核 / 无公开端点 |  |
 

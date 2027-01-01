@@ -1,5 +1,5 @@
 {
-  "snapshot_id": "sha256:eb64f458407d5c76630cca73f93db2d06ac5bef6cc427ba5fdbcae11d72b616f",
+  "snapshot_id": "sha256:8a4341f3f30396ebb0c016c4991459ec44ca546f295ad6dc9fda0f4e35304fad",
   "taxonomy": {
     "categories": {
       "10": {
@@ -7325,6 +7325,65 @@
     },
     {
       "catalog": {
+        "category": "05",
+        "subcategory": "05.strategy-signal"
+      },
+      "catalog_status": "approved",
+      "category": "05",
+      "commit_sha": "391dff3215a1c2dbb1ece516ad0c7576c7222ae3",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "公募基金季报绩优新进重仓与拥挤减仓跟踪助手。用于 A 股公募季报披露后筛选重仓变化、检查下一开盘新信号、复盘基金共同减持核验相对沪深300与中证500的10、20、60日扣费表现，或研究翻倍股、重仓覆盖、延迟入场和次年回报。Use when tracking quarterly Chinese public fund holdings or testing post-disclosure equity signals.",
+      "health": "auto-admitted",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2027-01-02",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-fund-quarterly-tracker",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "monitoring",
+      "status": "active",
+      "subcategory": "05.strategy-signal",
+      "summary_en": "Tracks mutual-fund top-ten entries and crowded cuts, with net next-open portfolio tests at three holding horizons.",
+      "summary_zh": "按公募季报实际披露日追踪绩优新进与拥挤减仓，按首个开盘核验三个持有窗口的扣费超额、回撤和错失上涨。",
+      "tags": [
+        "a-shares",
+        "mutual-funds",
+        "holdings",
+        "disclosure",
+        "backtesting",
+        "pandadata"
+      ],
+      "url": "https://github.com/quantskills/skill-fund-quarterly-tracker",
+      "validation_level": "runnable",
+      "workflow": {
+        "primary_stage": "monitoring",
+        "workflow_stages": [
+          "data-ingestion",
+          "factor-screening",
+          "portfolio-construction",
+          "backtesting",
+          "evaluation",
+          "risk",
+          "monitoring",
+          "reporting"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
         "category": "02",
         "subcategory": "02.factor-generation"
       },
@@ -9464,6 +9523,62 @@
     },
     {
       "catalog": {
+        "category": "03",
+        "subcategory": "03.a-share-equity"
+      },
+      "catalog_status": "approved",
+      "category": "03",
+      "commit_sha": "a8d60a1caa6fd87a5453882a608570c3e1e7741e",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "新股网下询价热度与次新股交易避坑助手。用于沪深新股上市收盘后查单股热度、管理人报价分歧、网下认购倍数、首日换手和风险卡，查上市后第 10 至 60 个交易日沿均线走强、U 形修复、机构龙虎榜、热门概念、行业与次新风格，复核 5、20、60 日收益、同股择时及样本外账户。Use when assessing China A-share IPO bidding, post-listing risk or held-out returns.",
+      "health": "auto-admitted",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2027-01-02",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-ipo-inquiry-risk",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "evaluation",
+      "status": "active",
+      "subcategory": "03.a-share-equity",
+      "summary_en": "Check IPO risk, disclosed institutional trades, peer momentum, trend and base recovery with matched entry and portfolio tests.",
+      "summary_zh": "查沪深新股首日询价风险与次新股均线、U 形、机构买榜和热门方向，核对同票择时和账户回撤。",
+      "tags": [
+        "a-shares",
+        "ipo",
+        "inquiry",
+        "turnover",
+        "risk",
+        "pandadata"
+      ],
+      "url": "https://github.com/quantskills/skill-ipo-inquiry-risk",
+      "validation_level": "runnable",
+      "workflow": {
+        "primary_stage": "evaluation",
+        "workflow_stages": [
+          "data-ingestion",
+          "backtesting",
+          "evaluation",
+          "risk",
+          "reporting"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
         "category": "07",
         "subcategory": "07.workflow-audit"
       },
@@ -9883,6 +9998,57 @@
       ],
       "url": "https://github.com/quantskills/skill-large-pool-factor-clustering",
       "validation_level": "listed",
+      "workflow": {
+        "primary_stage": "factor-screening",
+        "workflow_stages": [
+          "factor-screening",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
+        "category": "02",
+        "subcategory": "02.factor-selection"
+      },
+      "catalog_status": "approved",
+      "category": "02",
+      "commit_sha": "9d3cfb94d84a592d8e4f58f60a89487c8355a6c1",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Partition factors with train-only Leiden community detection on a declared similarity graph. Use when an agent needs modularity-based communities in a sparse factor-similarity graph. Do not silently alter graph sparsification or resolution after inspecting downstream results.",
+      "health": "auto-admitted",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2027-01-02",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-leiden-factor-community",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "factor-screening",
+      "status": "active",
+      "subcategory": "02.factor-selection",
+      "summary_en": "Train-only Leiden community detection on a factor similarity graph.",
+      "summary_zh": "使用训练期因子相似度图执行 Leiden 图社区发现并选择真实代表因子。",
+      "tags": [
+        "factor-selection",
+        "leiden",
+        "community-detection",
+        "graph"
+      ],
+      "url": "https://github.com/quantskills/skill-leiden-factor-community",
+      "validation_level": "runnable",
       "workflow": {
         "primary_stage": "factor-screening",
         "workflow_stages": [
@@ -11718,6 +11884,62 @@
     },
     {
       "catalog": {
+        "category": "04",
+        "subcategory": "04.liquidity-risk"
+      },
+      "catalog_status": "approved",
+      "category": "04",
+      "commit_sha": "f5b0217beff6d4002b69a4c493d8b114473c4c73",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "小微盘踩踏预警灯与大小盘防御切仓交易助手。用于 A 股收盘后查看小微盘拥挤度、核对下一交易日的中证 2000 与沪深 300 ETF 切换目标，或检验 2024 年初冲击的减损和误报踏空。Use when reviewing small-cap stress in China equities or testing defensive ETF rotation after the close.",
+      "health": "auto-admitted",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2027-01-02",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-microcap-stampede",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "risk",
+      "status": "active",
+      "subcategory": "04.liquidity-risk",
+      "summary_en": "End-of-day China small-cap stress lights with next-open ETF targets, ten-day false alarms and costed drawdown comparisons.",
+      "summary_zh": "收盘后给出小微盘踩踏风险灯、目标仓位和恢复条件，按次日开盘核算真实 ETF 历史切换中的减损、换手与误报成本。",
+      "tags": [
+        "a-shares",
+        "microcap",
+        "liquidity",
+        "risk",
+        "etf",
+        "pandadata"
+      ],
+      "url": "https://github.com/quantskills/skill-microcap-stampede",
+      "validation_level": "runnable",
+      "workflow": {
+        "primary_stage": "risk",
+        "workflow_stages": [
+          "data-ingestion",
+          "backtesting",
+          "evaluation",
+          "risk",
+          "reporting"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
         "category": "05",
         "subcategory": "05.market-microstructure"
       },
@@ -12208,6 +12430,58 @@
         "recommendation_rank": null,
         "recommendation_group": null
       }
+    },
+    {
+      "catalog": {
+        "category": "06",
+        "subcategory": "06.statistical-ml-models"
+      },
+      "catalog_status": "approved",
+      "category": "06",
+      "commit_sha": "06b2a7409315bce9d453c63ed17102b4eee250fe",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Use when running reproducible cross-sectional factor experiments with a nam model, fixed preprocessing, seed ensembles, OOS evaluation, and TopN backtests.",
+      "health": "auto-admitted",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2027-01-02",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-nam-factor-model",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "modeling",
+      "status": "active",
+      "subcategory": "06.statistical-ml-models",
+      "summary_en": "Run reproducible cross-sectional factor experiments with a nam model, seed ensembles, OOS evaluation, and TopN backtests.",
+      "summary_zh": "训练神经加性模型，逐因子解释验证期和样本外的股票预测。",
+      "tags": [
+        "nam",
+        "deep-learning",
+        "factor-model",
+        "oos-backtest"
+      ],
+      "url": "https://github.com/quantskills/skill-nam-factor-model",
+      "validation_level": "runnable",
+      "workflow": {
+        "primary_stage": "modeling",
+        "workflow_stages": [
+          "modeling",
+          "backtesting",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
     },
     {
       "catalog": {
@@ -16502,6 +16776,58 @@
     },
     {
       "catalog": {
+        "category": "06",
+        "subcategory": "06.statistical-ml-models"
+      },
+      "catalog_status": "approved",
+      "category": "06",
+      "commit_sha": "7f9577645e9dce275d4f236dfe4988c3a5d8a880",
+      "current_ranking_eligible": false,
+      "declaration_file": "SKILL.md",
+      "declaration_status": "legacy",
+      "default_branch": "main",
+      "description": "Use when running reproducible cross-sectional factor experiments with a tcn model, fixed preprocessing, seed ensembles, OOS evaluation, and TopN backtests.",
+      "health": "auto-admitted",
+      "interface": null,
+      "interface_status": "pending-maintainer",
+      "last_validated": "2027-01-02",
+      "license": "GPL-3.0-only",
+      "maintainer_type": "community",
+      "name": "skill-tcn-factor-model",
+      "platforms": [
+        "cursor",
+        "claude-code",
+        "codex",
+        "hermes",
+        "openclaw"
+      ],
+      "project_type": "skill",
+      "requires": [],
+      "stage": "modeling",
+      "status": "active",
+      "subcategory": "06.statistical-ml-models",
+      "summary_en": "Run reproducible cross-sectional factor experiments with a tcn model, seed ensembles, OOS evaluation, and TopN backtests.",
+      "summary_zh": "按股票因果组窗，用扩张卷积预测截面得分并验证历史信息增益。",
+      "tags": [
+        "tcn",
+        "deep-learning",
+        "factor-model",
+        "oos-backtest"
+      ],
+      "url": "https://github.com/quantskills/skill-tcn-factor-model",
+      "validation_level": "runnable",
+      "workflow": {
+        "primary_stage": "modeling",
+        "workflow_stages": [
+          "modeling",
+          "backtesting",
+          "evaluation"
+        ]
+      },
+      "evaluation": null
+    },
+    {
+      "catalog": {
         "category": "10",
         "subcategory": "10.skill-template"
       },
@@ -17581,7 +17907,7 @@
   "compatibility_edges": [],
   "evaluations": {
     "mode": "shadow",
-    "snapshot_digest": "8bd7db657b212a89b9245e8a8e3c6cc17cac6392d916b9c7fdf2a82836dfc908",
+    "snapshot_digest": "fe4ef6e9b5e94802a71db050c99fcb39c0df949caf698876c2b2779010165748",
     "score_record_count": 217,
     "recommended_record_count": 28,
     "recommendation_policy": "shadow-category-quartile.v1"
