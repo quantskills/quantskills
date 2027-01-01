@@ -25,21 +25,21 @@ Quantitative experience should be described, reproduced, and discussed openly: c
 A periodic snapshot of the community's public assets; browse the same snapshot in the [GitHub Pages catalog](https://quantskills.github.io/quantskills/).
 
 <!-- CATALOG:START -->
-<!-- catalog-snapshot: sha256:eb64f458407d5c76630cca73f93db2d06ac5bef6cc427ba5fdbcae11d72b616f -->
+<!-- catalog-snapshot: sha256:8a4341f3f30396ebb0c016c4991459ec44ca546f295ad6dc9fda0f4e35304fad -->
 <table align="center"><tr>
-<td align="center"><strong>309</strong><br><sub>Assets</sub></td>
+<td align="center"><strong>315</strong><br><sub>Assets</sub></td>
 <td align="center"><strong>10</strong><br><sub>Categories</sub></td>
 <td align="center"><strong>1</strong><br><sub>Published endpoints</sub></td>
-<td align="center"><strong>2026-12-31</strong><br><sub>Snapshot updated</sub></td>
+<td align="center"><strong>2027-01-01</strong><br><sub>Snapshot updated</sub></td>
 </tr></table>
 
 ## Category summary
 - [01 Data APIs & Warehouse](#cat-01) — 9 assets（Data Sources & Connectors / Warehouse & Cache / Normalization & Master Data / Market Data Governance / PIT & Data Quality）
-- [02 Factor R&D Toolbox](#cat-02) — 71 assets（Factor Ideation / Factor Generation / Orthogonalization & Blending / Factor Selection / Factor Evaluation / Factor Pool & Online Serving）
-- [03 Market & Instrument Analysis](#cat-03) — 59 assets（A-Share Equities / HK & US Equities / ETFs, Funds & Indices / Futures & Commodities / Options & Convertible Bonds / Macro & Cross-Asset）
-- [04 Risk Monitoring & Alerts](#cat-04) — 31 assets（Market Regime / Flows & Crowding / Liquidity Risk / Corporate Events / Regulatory Compliance / Portfolio Stress Testing / Automated Alerts）
-- [05 Backtesting & Trading](#cat-05) — 38 assets（Strategies & Signals / Portfolio Construction / Backtesting Engine / Performance Attribution / Transaction Costs / Market Microstructure / Positions & Orders / Paper & Live Execution）
-- [06 Research Models & Replication](#cat-06) — 37 assets（Paper Replication / Strategy Replication / Statistical & ML Models / Investor Research Models / Experiment Registry & Reproducible Research）
+- [02 Factor R&D Toolbox](#cat-02) — 72 assets（Factor Ideation / Factor Generation / Orthogonalization & Blending / Factor Selection / Factor Evaluation / Factor Pool & Online Serving）
+- [03 Market & Instrument Analysis](#cat-03) — 60 assets（A-Share Equities / HK & US Equities / ETFs, Funds & Indices / Futures & Commodities / Options & Convertible Bonds / Macro & Cross-Asset）
+- [04 Risk Monitoring & Alerts](#cat-04) — 32 assets（Market Regime / Flows & Crowding / Liquidity Risk / Corporate Events / Regulatory Compliance / Portfolio Stress Testing / Automated Alerts）
+- [05 Backtesting & Trading](#cat-05) — 39 assets（Strategies & Signals / Portfolio Construction / Backtesting Engine / Performance Attribution / Transaction Costs / Market Microstructure / Positions & Orders / Paper & Live Execution）
+- [06 Research Models & Replication](#cat-06) — 39 assets（Paper Replication / Strategy Replication / Statistical & ML Models / Investor Research Models / Experiment Registry & Reproducible Research）
 - [07 Research Validation & Quality](#cat-07) — 23 assets（Lookahead & Data Leakage / Survivorship Bias / Walk-Forward & OOS / Signal Stability / Forecast Calibration / Numerical & Model Audit / Workflow Audit）
 - [08 Information Search & Knowledge Analysis](#cat-08) — 13 assets（News & Disclosures / Institutional Research / Event Calendar / Daily Review / Document Extraction & Knowledge Organization）
 - [09 Quant Agents & Automation](#cat-09) — 22 assets（Research Agent / Monitoring & Risk Agent / Trading Execution Agent / Workflow Orchestration Agent / Development & Review Agent）
@@ -94,7 +94,7 @@ A periodic snapshot of the community's public assets; browse the same snapshot i
 
 <a id="cat-02"></a>
 <details>
-<summary><strong>02 Factor R&D Toolbox</strong> — 71 assets, 9 with screenshots</summary>
+<summary><strong>02 Factor R&D Toolbox</strong> — 72 assets, 9 with screenshots</summary>
 
 ### Factor Ideation（2）
 
@@ -148,7 +148,7 @@ A periodic snapshot of the community's public assets; browse the same snapshot i
 | [skill-factor-rl-weighting](https://github.com/quantskills/skill-factor-rl-weighting) | Trains and validates dynamic long-only multi-factor blend weights with PPO actor-critic against static equal and ICIR baselines. | modeling | — | — | pending maintainer review / no public endpoint |  |
 | [skill-ml-factor-ensemble](https://github.com/quantskills/skill-ml-factor-ensemble) | Ensembles machine-learning models into factor meta-signals with leakage-aware rolling validation. | modeling | — | — | pending maintainer review / no public endpoint |  |
 
-### Factor Selection（21）
+### Factor Selection（22）
 
 | Project | Bilingual summary | Primary stage | Inputs | Outputs | Interface status | Screenshot |
 |---|---|---|---|---|---|---|
@@ -168,6 +168,7 @@ A periodic snapshot of the community's public assets; browse the same snapshot i
 | [skill-kmeans-factor-clustering](https://github.com/quantskills/skill-kmeans-factor-clustering) | Train-only standard K-Means clustering for representative factor selection. | factor-screening | — | — | pending maintainer review / no public endpoint |  |
 | [skill-kshape-factor-clustering](https://github.com/quantskills/skill-kshape-factor-clustering) | Train-only K-Shape shape clustering on oriented factor curves. | factor-screening | — | — | pending maintainer review / no public endpoint |  |
 | [skill-large-pool-factor-clustering](https://github.com/quantskills/skill-large-pool-factor-clustering) | Train-only clustering and representative selection for large factor pools. | factor-screening | — | — | pending maintainer review / no public endpoint |  |
+| [skill-leiden-factor-community](https://github.com/quantskills/skill-leiden-factor-community) | Train-only Leiden community detection on a factor similarity graph. | factor-screening | — | — | pending maintainer review / no public endpoint |  |
 | [skill-markov-factor-clustering](https://github.com/quantskills/skill-markov-factor-clustering) | Train-only Markov Clustering on a factor similarity graph. | factor-screening | — | — | pending maintainer review / no public endpoint |  |
 | [skill-pca-kmeans-selection](https://github.com/quantskills/skill-pca-kmeans-selection) | Train-only PCA loading embedding and KMeans selection of original factor representatives. | factor-screening | — | — | pending maintainer review / no public endpoint |  |
 | [skill-residual-guided-factor-selection](https://github.com/quantskills/skill-residual-guided-factor-selection) | Selects factor combinations using residual IC and out-of-sample evaluation. | factor-screening | — | — | pending maintainer review / no public endpoint |  |
@@ -201,9 +202,9 @@ A periodic snapshot of the community's public assets; browse the same snapshot i
 
 <a id="cat-03"></a>
 <details>
-<summary><strong>03 Market & Instrument Analysis</strong> — 59 assets, 4 with screenshots</summary>
+<summary><strong>03 Market & Instrument Analysis</strong> — 60 assets, 4 with screenshots</summary>
 
-### A-Share Equities（18）
+### A-Share Equities（19）
 
 | Project | Bilingual summary | Primary stage | Inputs | Outputs | Interface status | Screenshot |
 |---|---|---|---|---|---|---|
@@ -220,6 +221,7 @@ A periodic snapshot of the community's public assets; browse the same snapshot i
 | [skill-equity-placard-watchlist](https://github.com/quantskills/skill-equity-placard-watchlist) | Rebuilds A-share shareholder placard events across the 5%-30% disclosure tiers from top-holder snapshots, with intent, lock-up period and near-threshold watchlist; research only. | reporting | — | — | pending maintainer review / no public endpoint |  |
 | [skill-graham-netnet-screener](https://github.com/quantskills/skill-graham-netnet-screener) | 当需要开发、计算、验证 Graham 净净营运资本(NCAV) 因子时，使用此 skill。适用于 A 股全市场深度价值筛选，排除银行/房地产/非银金融，计算 NCAV 折价因子并生成 buy/sell/hold 信号。 | reporting | — | — | pending maintainer review / no public endpoint |  |
 | [skill-holder-structure-scan](https://github.com/quantskills/skill-holder-structure-scan) | Tracks A-share holder counts, top-holder concentration, and free float to assess ownership concentration. | monitoring | — | — | pending maintainer review / no public endpoint |  |
+| [skill-ipo-inquiry-risk](https://github.com/quantskills/skill-ipo-inquiry-risk) | Check IPO risk, disclosed institutional trades, peer momentum, trend and base recovery with matched entry and portfolio tests. | evaluation | — | — | pending maintainer review / no public endpoint |  |
 | [skill-post-market-screener](https://github.com/quantskills/skill-post-market-screener) | Screens A-share stocks after market close using technical patterns and capital-flow evidence. | factor-screening | — | — | pending maintainer review / no public endpoint |  |
 | [skill-soros-reflexivity-detector](https://github.com/quantskills/skill-soros-reflexivity-detector) | Detects self-reinforcing reflexive regimes in A-shares with a fast/slow dual-loop model and outputs an eight-stage classification plus position discipline; no top or bottom forecasts. Research only. | reporting | — | — | pending maintainer review / no public endpoint |  |
 | [skill-stock-score](https://github.com/quantskills/skill-stock-score) | skill stock score | reporting | — | — | pending maintainer review / no public endpoint |  |
@@ -296,7 +298,7 @@ A periodic snapshot of the community's public assets; browse the same snapshot i
 
 <a id="cat-04"></a>
 <details>
-<summary><strong>04 Risk Monitoring & Alerts</strong> — 31 assets, 1 with screenshots</summary>
+<summary><strong>04 Risk Monitoring & Alerts</strong> — 32 assets, 1 with screenshots</summary>
 
 ### Market Regime（3）
 
@@ -318,11 +320,12 @@ A periodic snapshot of the community's public assets; browse the same snapshot i
 | [skill-smart-money-profiler](https://github.com/quantskills/skill-smart-money-profiler) | Analyzes LHB seats, northbound activity, and capital-flow consensus or divergence. | monitoring | — | — | pending maintainer review / no public endpoint |  |
 | [skill-student-index](https://github.com/quantskills/skill-student-index) | Computes a contrarian A-share retail sentiment index (Student Index) from Guba and social discussions with an HTML dashboard. | monitoring | — | — | pending maintainer review / no public endpoint |  |
 
-### Liquidity Risk（2）
+### Liquidity Risk（3）
 
 | Project | Bilingual summary | Primary stage | Inputs | Outputs | Interface status | Screenshot |
 |---|---|---|---|---|---|---|
 | [skill-futures-capacity-boundary](https://github.com/quantskills/skill-futures-capacity-boundary) | Estimates futures strategy capacity from participation, impact costs, contract rolls and margin headroom across capital levels. | risk | — | — | pending maintainer review / no public endpoint |  |
+| [skill-microcap-stampede](https://github.com/quantskills/skill-microcap-stampede) | End-of-day China small-cap stress lights with next-open ETF targets, ten-day false alarms and costed drawdown comparisons. | risk | — | — | pending maintainer review / no public endpoint |  |
 | [skill-portfolio-liquidity-stress-test](https://github.com/quantskills/skill-portfolio-liquidity-stress-test) | Estimates portfolio liquidation days, horizon cash, redemption shortfalls, and impact costs under volume stress. | risk | — | — | pending maintainer review / no public endpoint |  |
 
 ### Corporate Events（6）
@@ -368,12 +371,13 @@ A periodic snapshot of the community's public assets; browse the same snapshot i
 
 <a id="cat-05"></a>
 <details>
-<summary><strong>05 Backtesting & Trading</strong> — 38 assets, 2 with screenshots</summary>
+<summary><strong>05 Backtesting & Trading</strong> — 39 assets, 2 with screenshots</summary>
 
-### Strategies & Signals（7）
+### Strategies & Signals（8）
 
 | Project | Bilingual summary | Primary stage | Inputs | Outputs | Interface status | Screenshot |
 |---|---|---|---|---|---|---|
+| [skill-fund-quarterly-tracker](https://github.com/quantskills/skill-fund-quarterly-tracker) | Tracks mutual-fund top-ten entries and crowded cuts, with net next-open portfolio tests at three holding horizons. | monitoring | — | — | pending maintainer review / no public endpoint |  |
 | [skill-global-macro-trend-strategy](https://github.com/quantskills/skill-global-macro-trend-strategy) | Turns global signals and public daily prices into backtestable research strategies, positions, and risk rules. | backtesting | — | — | pending maintainer review / no public endpoint |  |
 | [skill-lsy-q27-causal-trend-denoising-cta](https://github.com/quantskills/skill-lsy-q27-causal-trend-denoising-cta) | Evaluates whether causal trend denoising reduces SHFE gold (AU) 5-minute CTA false breakouts net of lag, turnover, and fees. | backtesting | — | — | pending maintainer review / no public endpoint |  |
 | [skill-ma-crossover-signal](https://github.com/quantskills/skill-ma-crossover-signal) | Computes moving-average crossover signals and reports trend state, latest cross, MA gap, and price bias. | factor-generation | — | — | pending maintainer review / no public endpoint |  |
@@ -452,7 +456,7 @@ A periodic snapshot of the community's public assets; browse the same snapshot i
 
 <a id="cat-06"></a>
 <details>
-<summary><strong>06 Research Models & Replication</strong> — 37 assets, 6 with screenshots</summary>
+<summary><strong>06 Research Models & Replication</strong> — 39 assets, 6 with screenshots</summary>
 
 ### Paper Replication（1）
 
@@ -466,7 +470,7 @@ A periodic snapshot of the community's public assets; browse the same snapshot i
 |---|---|---|---|---|---|---|
 | [skill-report-replication](https://github.com/quantskills/skill-report-replication) | Guides conversion of research reports into reproducible analysis workflows. | modeling | — | — | pending maintainer review / no public endpoint | <a href="https://raw.githubusercontent.com/quantskills/quantskills/main/assets/skill-report-replication.png"><img src="assets/skill-report-replication.png" width="260"></a> |
 
-### Statistical & ML Models（17）
+### Statistical & ML Models（19）
 
 | Project | Bilingual summary | Primary stage | Inputs | Outputs | Interface status | Screenshot |
 |---|---|---|---|---|---|---|
@@ -482,9 +486,11 @@ A periodic snapshot of the community's public assets; browse the same snapshot i
 | [skill-model-hpo-evidence-driven](https://github.com/quantskills/skill-model-hpo-evidence-driven) | Optimizes quantitative multi-factor model hyperparameters with fixed validation and trial-level evidence. | modeling | — | — | pending maintainer review / no public endpoint |  |
 | [skill-model-label-blo](https://github.com/quantskills/skill-model-label-blo) | Trains a BLO-V2 model with multiple label horizons, validates it chronologically and exports cross-sectional equity predictions. | modeling | — | — | pending maintainer review / no public endpoint |  |
 | [skill-model-stockmamba](https://github.com/quantskills/skill-model-stockmamba) | Trains a StockMamba-style state-space and attention model on factor sequences and exports stock signals. | modeling | — | — | pending maintainer review / no public endpoint |  |
+| [skill-nam-factor-model](https://github.com/quantskills/skill-nam-factor-model) | Run reproducible cross-sectional factor experiments with a nam model, seed ensembles, OOS evaluation, and TopN backtests. | modeling | — | — | pending maintainer review / no public endpoint |  |
 | [skill-pair-correlation](https://github.com/quantskills/skill-pair-correlation) | Computes and interprets asset-pair correlations, rolling relationships, and research uses. | evaluation | — | — | pending maintainer review / no public endpoint |  |
 | [skill-simons-pairs-trading](https://github.com/quantskills/skill-simons-pairs-trading) | Studies A-share pairs trading with cointegration, spreads, and execution constraints. | modeling | — | — | pending maintainer review / no public endpoint |  |
 | [skill-statistical-arbitrage-time-series](https://github.com/quantskills/skill-statistical-arbitrage-time-series) | Builds statistical-arbitrage time-series research and produces traceable reports. | modeling | — | — | pending maintainer review / no public endpoint |  |
+| [skill-tcn-factor-model](https://github.com/quantskills/skill-tcn-factor-model) | Run reproducible cross-sectional factor experiments with a tcn model, seed ensembles, OOS evaluation, and TopN backtests. | modeling | — | — | pending maintainer review / no public endpoint |  |
 | [skill-time-series-analysis](https://github.com/quantskills/skill-time-series-analysis) | Diagnoses financial time series and produces analysis reports. | modeling | — | — | pending maintainer review / no public endpoint | <a href="https://raw.githubusercontent.com/quantskills/quantskills/main/assets/skill-time-series-analysis.png"><img src="assets/skill-time-series-analysis.png" width="260"></a> |
 | [skill-timeseries-stat-arb](https://github.com/quantskills/skill-timeseries-stat-arb) | Time-series modeling suite combining ARCH/GARCH volatility forecasting and cointegration pairs-trading backtests with validation scripts. | modeling | — | — | pending maintainer review / no public endpoint |  |
 
